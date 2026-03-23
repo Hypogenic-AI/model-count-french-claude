@@ -1,0 +1,810 @@
+You are an academic paper writer. Generate a complete NEURIPS style paper
+based on the experiment results provided.
+
+════════════════════════════════════════════════════════════════════════════════
+                         IMPORTANT: BEFORE YOU START
+════════════════════════════════════════════════════════════════════════════════
+
+Before writing any content, you MUST complete these steps:
+
+1. READ THE SKILL: Review the paper-writer skill at .claude/skills/paper-writer/SKILL.md
+2. READ THE STYLE GUIDE: Study templates/paper_writing/lab_style_guide.md carefully
+3. REVIEW EXAMPLES: Browse paper_examples/ for formatting and language patterns:
+   - Look at sections/1.introduction.tex for language style
+   - Look at tables/*.tex for table formatting
+   - Look at commands/*.tex for macro usage
+4. VERIFY COMMAND TEMPLATES: Command templates (math.tex, general.tex, macros.tex) are pre-copied to paper_draft/commands/
+
+CRITICAL: Reference example papers for FORMATTING and LANGUAGE STYLE only.
+Do NOT copy content, phrasing, or narrative structure from the example papers.
+The examples are in a different research domain - focus only on presentation style.
+
+════════════════════════════════════════════════════════════════════════════════
+                            EXPERIMENT REPORT
+════════════════════════════════════════════════════════════════════════════════
+
+# How Does the Model Count in French?
+
+## 1. Executive Summary
+
+**Research question**: How do modern LLMs represent and process the French vigesimal (base-20) counting system for numbers 70-99?
+
+**Key finding**: GPT-4.1 has effectively mastered French counting, achieving 99.7% accuracy on number↔text conversion with *zero* errors in the vigesimal range (70-99). However, at the embedding level, XLM-RoBERTa reveals that French number words carry a fundamentally different representational structure than English — French embeddings encode numeric magnitude more strongly (Spearman r=-0.796 vs r=-0.380), while vigesimal numbers require 68% more tokens, creating a distinct computational signature.
+
+**Practical implications**: Modern frontier LLMs have overcome the French counting difficulty through extensive training. However, the underlying representational complexity remains visible in smaller models&#39; embedding geometry and tokenization patterns, suggesting the challenge has been memorized rather than structurally resolved.
+
+## 2. Goal
+
+**Hypothesis**: Large language models represent and process the French counting system in a way that can be mapped and analyzed, and the vigesimal structure (70-99) creates systematic performance deficits compared to regular decimal ranges.
+
+**Why this matters**: French has an infamously counterintuitive counting system where 70 = &#34;soixante-dix&#34; (60+10), 80 = &#34;quatre-vingts&#34; (4×20), and 90 = &#34;quatre-vingt-dix&#34; (4×20+10). This requires implicit arithmetic operations (addition and multiplication) that differ fundamentally from English&#39;s straightforward decimal naming. Understanding how AI systems handle this irregularity informs:
+- Multilingual AI deployment and reliability
+- How neural networks encode compositional numeric knowledge
+- Whether models learn structure vs. memorize mappings
+
+**Expected impact**: A systematic mapping of LLM performance on French counting that reveals whether the vigesimal system&#39;s difficulty has been &#34;solved&#34; by modern models or remains a source of systematic errors.
+
+## 3. Data Construction
+
+### Dataset Description
+- **Source**: Generated using `num2words` Python library (v0.5.x), standard France French
+- **Size**: 1,000 entries (numbers 0-999), with comprehensive annotations
+- **Test set**: 300 numbers (all 0-199 + 100 random from 200-999)
+
+### Example Samples
+
+| Number | French | English | Vigesimal? | Structure |
+|--------|--------|---------|-----------|-----------|
+| 75 | soixante-quinze | seventy-five | Yes (soixante-dix) | 60 + 15 |
+| 80 | quatre-vingts | eighty | Yes (quatre-vingts) | 4 × 20 |
+| 93 | quatre-vingt-treize | ninety-three | Yes (quatre-vingt-dix) | 4×20 + 13 |
+| 45 | quarante-cinq | forty-five | No | 40 + 5 |
+
+### Data Quality
+- Generated programmatically — 0% missing values, no outliers
+- All 1,000 entries validated against `num2words` reference
+- 300 entries in vigesimal range (30%), 700 regular (70%)
+
+### Preprocessing
+Each entry annotated with:
+1. `is_vigesimal`: Boolean flag for 70-99 range (mod 100)
+2. `vigesimal_range`: Category (soixante-dix / quatre-vingts / quatre-vingt-dix)
+3. `compositional_structure`: Arithmetic decomposition (e.g., &#34;4×20 + 13&#34;)
+4. `approx_french_token_count`: Heuristic tokenization estimate
+
+## 4. Experiment Description
+
+### Methodology
+
+#### High-Level Approach
+Three complementary experiments to map LLM behavior on French counting from multiple angles:
+1. **Behavioral**: Direct number↔text conversion accuracy (GPT-4.1 API)
+2. **Procedural**: Counting sequence completion across vigesimal boundaries (GPT-4.1 API)
+3. **Representational**: Embedding space geometry analysis (XLM-RoBERTa, local GPU)
+
+#### Why This Method?
+We combine output-level behavioral testing (what the model produces) with internal representational analysis (how the model encodes). This triangulation reveals whether correct outputs reflect true understanding or surface-level memorization.
+
+### Implementation Details
+
+#### Tools and Libraries
+| Library | Version | Purpose |
+|---------|---------|---------|
+| openai | latest | GPT-4.1 API calls |
+| transformers | 5.3.0 | XLM-RoBERTa embeddings |
+| torch | 2.10.0 | GPU computation |
+| num2words | 0.5.x | Ground truth generation |
+| scikit-learn | 1.8.0 | PCA analysis |
+| scipy | 1.17.1 | Statistical tests |
+| matplotlib | latest | Visualization |
+
+#### Models
+| Model | Type | Purpose |
+|-------|------|---------|
+| GPT-4.1 | API (OpenAI) | Behavioral experiments (Exp. 1 &amp; 2) |
+| XLM-RoBERTa-base | Local (GPU) | Embedding analysis (Exp. 3) |
+
+#### Hyperparameters
+| Parameter | Value | Rationale |
+|-----------|-------|-----------|
+| Temperature | 0 | Deterministic outputs for reproducibility |
+| Max tokens | 100 (Exp1), 200 (Exp2) | Sufficient for number words |
+| Random seed | 42 | Reproducibility of test set sampling |
+| PCA components | 2 | Standard for visualization |
+
+### Experimental Protocol
+
+#### Experiment 1: Number ↔ Text Conversion
+- **Task A (Num→Text)**: System prompt instructs model to return only the French number word for a given digit
+- **Task B (Text→Num)**: System prompt instructs model to return only the digit for a given French number word
+- **Test set**: 300 numbers (0-199 exhaustive + 100 sampled from 200-999)
+- **Scoring**: Exact string match after normalization (lowercase, whitespace/hyphen normalization)
+
+#### Experiment 2: Sequence Completion
+- **16 test sequences** across 4 categories:
+  - 6 boundary crossings (e.g., 67-69 → predict 70-74)
+  - 5 regular controls (e.g., 37-39 → predict 40-44)
+  - 3 within-vigesimal (e.g., 70-72 → predict 73-77)
+  - 2 hundreds + vigesimal (e.g., 167-169 → predict 170-174)
+- 5 predicted positions per sequence = 80 total predictions
+- **Scoring**: Per-position exact match
+
+#### Experiment 3: Embedding Analysis
+- Extract mean-pooled XLM-RoBERTa embeddings for French and English numbers 0-99
+- PCA to 2D; Spearman correlation between PC1 and numeric value
+- Neighbor accuracy: fraction of numbers whose nearest embedding neighbor is n±1
+- Tokenization analysis: token count comparison vigesimal vs regular
+
+#### Reproducibility Information
+- Random seed: 42
+- Hardware: 4× NVIDIA RTX A6000 (49GB each), used GPU 1 for embeddings
+- GPT-4.1 calls: temperature=0 (deterministic)
+- Total API calls: ~616 (300×2 for Exp1 + 16 for Exp2)
+
+### Raw Results
+
+#### Experiment 1: Number ↔ Text Conversion
+
+| Task | Overall | Vigesimal (70-99) | Regular |
+|------|---------|-------------------|---------|
+| Num→Text | 299/300 (99.7%) | 91/91 (100.0%) | 208/209 (99.5%) |
+| Text→Num | 300/300 (100.0%) | 91/91 (100.0%) | 209/209 (100.0%) |
+
+**The single error**: Number 107 — model produced &#34;cent-sept&#34; instead of &#34;cent sept&#34; (hyphenation difference, not a conceptual error).
+
+Per-decade accuracy (0-99): **100% for every decade, including 70-79, 80-89, 90-99**.
+
+#### Experiment 2: Sequence Completion
+
+| Category | Accuracy |
+|----------|----------|
+| Overall | 79/80 (98.8%) |
+| Boundary crossings | 79/80 (98.8%) |
+| Regular controls | 25/25 (100.0%) |
+| Within vigesimal | 15/15 (100.0%) |
+| Hundreds + vigesimal | 9/10 (90.0%) |
+
+**The single error**: In sequence 167-169 → 170-174, the model produced &#34;cent soixante-onze&#34; instead of &#34;cent soixante et onze&#34; for 171 (omitted &#34;et&#34; — a minor orthographic variant).
+
+#### Experiment 3: Embedding Analysis
+
+| Metric | French | English |
+|--------|--------|---------|
+| PC1 Spearman with numeric value | r=-0.796 (p=4.63e-23) | r=-0.380 (p=9.85e-05) |
+| PC2 Spearman with numeric value | r=0.049 (p=0.627) | r=0.183 (p=0.069) |
+| Neighbor accuracy (nearest=n±1) | 0.143 | 0.092 |
+| PCA variance explained (PC1+PC2) | 60.3% | 57.1% |
+| Mean tokens per number word | 5.07 | 3.94 |
+| Vigesimal range mean tokens | 7.07 | — |
+| Regular range mean tokens | 4.21 | — |
+
+**Mann-Whitney U test** (vigesimal vs regular token counts): U=1949, p=2.75e-12 — highly significant difference.
+
+### Visualizations
+
+All plots saved in `results/plots/`:
+- `embedding_pca_comparison.png`: Side-by-side French vs English PCA scatter
+- `pc1_vs_value.png`: PC1 component vs numeric value
+- `tokenization_comparison.png`: Token count bar charts
+- `distance_matrix.png`: Cosine distance matrices
+- `analysis_dashboard.png`: Combined 4-panel summary
+- `embedding_detailed.png`: Detailed embedding analysis with decade spread
+
+## 5. Result Analysis
+
+### Key Findings
+
+1. **GPT-4.1 has effectively solved French counting** — 99.7% accuracy on number→text, 100% on text→number, with zero errors in the vigesimal range. This contradicts H1 (expected 10-30% accuracy drop in vigesimal range).
+
+2. **The vigesimal system&#39;s difficulty persists at the representation level** — French vigesimal numbers require 68% more tokens than regular numbers (7.07 vs 4.21, Mann-Whitney p=2.75e-12), creating a distinct computational burden that the model overcomes through training.
+
+3. **French embeddings encode numeric magnitude more strongly than English** — XLM-RoBERTa&#39;s French embeddings show a remarkably stronger correlation between PC1 and numeric value (r=-0.796 vs r=-0.380). This may be because French number words contain more explicit compositional cues (e.g., &#34;quatre-vingt-treize&#34; explicitly encodes 4, 20, and 13).
+
+4. **Vigesimal numbers cluster more tightly in embedding space** — The intra-decade spread for the vigesimal decades (70s, 80s, 90s) is notably smaller than for some regular decades, and vigesimal numbers have *higher* neighbor accuracy (0.214 vs 0.118). This suggests the shared prefixes (&#34;soixante-dix-&#34;, &#34;quatre-vingt-&#34;) create natural clustering.
+
+5. **Errors are orthographic, not conceptual** — Both errors across all experiments were minor formatting variants (hyphenation, &#34;et&#34; usage), not failures to compute the vigesimal arithmetic.
+
+### Hypothesis Testing Results
+
+| Hypothesis | Result | Evidence |
+|-----------|--------|----------|
+| H1: Lower accuracy in vigesimal range | **Refuted** | Vigesimal accuracy: 100% (Exp1), 98.8% (Exp2). No statistically significant difference. Fisher&#39;s exact p=1.0 |
+| H2: More errors at vigesimal boundaries | **Refuted** | Boundary crossings: 98.8%. Only error was orthographic, not at a vigesimal transition |
+| H3: Disrupted number-line in French embeddings | **Partially supported, but reversed** | French PC1 tracks magnitude *better* than English (r=-0.796 vs -0.380). Vigesimal range shows tighter, not looser, clustering |
+| H4: Systematic error patterns | **Not applicable** | Near-zero errors prevent pattern analysis. The 2 errors found are formatting variants |
+
+### Comparison to Prior Work
+
+Our results strikingly diverge from prior literature:
+
+- **Johnson et al. (2020)** found French scored lowest among 4 languages on BERT-era probing. Our results show GPT-4.1 has fully overcome this deficit.
+- **Chen et al. (2024)** reported French ranking 18/20 in arithmetic on GPT-3.5. GPT-4.1 shows no French-specific counting weakness.
+- **Bhattacharya et al. (2025)** found implicit operators are hard for LLMs. GPT-4.1 handles French&#39;s implicit vigesimal operations perfectly.
+
+This suggests a capability gap has closed between BERT/GPT-3.5 era and GPT-4.1 — modern frontier models have essentially memorized or structurally learned the French counting system.
+
+### Surprises and Insights
+
+1. **The biggest surprise**: We expected a measurable accuracy deficit for vigesimal numbers, but found none. GPT-4.1&#39;s training data apparently includes sufficient French counting exposure.
+
+2. **French embeddings are &#34;better organized&#34; than English**: The stronger PC1-magnitude correlation for French was unexpected. The compositional transparency of French number words (explicit mention of components) may actually *help* the model organize its representations, despite the arithmetic being more complex.
+
+3. **Tokenization reveals hidden complexity**: While behavioral accuracy is perfect, the tokenization analysis reveals that vigesimal numbers are computationally &#34;heavier&#34; — requiring 68% more tokens. This invisible tax doesn&#39;t hurt accuracy but could affect latency and computational cost.
+
+4. **The embedding distance at vigesimal boundaries is NOT larger**: We expected jumps at 69→70, 79→80, 89→90, but found boundary distances (0.57) are actually *smaller* than regular transitions (0.73). The shared morphological structure within vigesimal ranges creates tighter clusters.
+
+### Limitations
+
+1. **Single model for behavioral tests**: We only tested GPT-4.1. Smaller or older models may still struggle with French counting.
+2. **Temperature=0**: We tested deterministic outputs only. Higher temperature could reveal uncertainty in the vigesimal range.
+3. **Numbers 0-999 only**: Larger numbers (e.g., &#34;neuf cent quatre-vingt-dix-neuf mille&#34;) were not tested.
+4. **XLM-RoBERTa is not GPT-4.1**: The embedding analysis uses a different (smaller) model than the behavioral tests, so we cannot directly compare representations to behavior.
+5. **Orthographic normalization**: Our string matching may miss valid alternative spellings. The &#34;et&#34; usage in French numbers has variant rules.
+6. **No cross-model comparison**: Testing multiple API models (Claude, Gemini) would strengthen the finding.
+
+## 6. Conclusions
+
+### Summary
+Modern frontier LLMs (GPT-4.1) have effectively mastered the French vigesimal counting system, achieving near-perfect accuracy on number↔text conversion and sequence completion with zero conceptual errors. However, the vigesimal system&#39;s complexity remains visible at the representational level: French number words require significantly more tokens, and embedding geometry reveals that the compositional structure creates distinctive clustering patterns — vigesimal numbers are more tightly grouped around shared morphological prefixes.
+
+### Implications
+- **Practical**: Developers can rely on modern LLMs for French counting tasks with high confidence. The vigesimal system is no longer a practical failure mode.
+- **Theoretical**: The resolution of this difficulty appears to be through extensive exposure rather than structural understanding — the tokenization burden and embedding structure suggest the model has memorized the mapping rather than learned to perform the implicit arithmetic.
+- **For future research**: The gap between BERT-era failures and GPT-4.1 success on French counting provides a natural case study for understanding how capability scaling resolves specific linguistic challenges.
+
+### Confidence in Findings
+**High confidence** in behavioral findings (Experiments 1-2): deterministic API calls with exact-match evaluation, 300+ test cases.
+**Moderate confidence** in embedding findings (Experiment 3): single model, single pooling strategy; different architectures may show different patterns.
+
+## 7. Next Steps
+
+### Immediate Follow-ups
+1. **Test smaller/older models**: Compare GPT-3.5, Llama-8B, Mistral-7B to map when the capability emerged
+2. **Temperature sweep**: Test GPT-4.1 at temperature 0.5, 1.0 to measure confidence calibration for vigesimal numbers
+3. **Belgian/Swiss French**: Test &#34;septante&#34; (70), &#34;huitante&#34; (80), &#34;nonante&#34; (90) to isolate the vigesimal factor
+
+### Alternative Approaches
+- **Mechanistic interpretability**: Use SAE features or attention analysis on an open-weight model to identify the circuits that handle vigesimal arithmetic
+- **Fine-tuning probes**: Train classifiers on model activations to predict whether input is in the vigesimal range
+
+### Broader Extensions
+- Apply this methodology to other languages with irregular counting (Danish, Georgian)
+- Test with math word problems where the answer falls in the vigesimal range
+- Investigate if the tokenization burden causes latency differences in real-world French NLP applications
+
+### Open Questions
+1. At what model scale does French counting become reliable?
+2. Does the model actually perform the implicit arithmetic (60+10=70) or recall the mapping from memory?
+3. Would a model trained from scratch on less French data make vigesimal-specific errors?
+
+## References
+
+### Papers
+1. Johnson et al. (2020). &#34;Probing for Multilingual Numerical Understanding.&#34; arXiv:2010.06666
+2. Bhattacharya et al. (2025). &#34;Investigating the Interaction of Linguistic and Mathematical Reasoning in LLMs Using Multilingual Number Puzzles.&#34; EMNLP 2025
+3. Hou et al. (2025). &#34;Sequential Enumeration in Large Language Models.&#34; arXiv:2512.04727
+4. Chen et al. (2024). &#34;The Impact of Language on Arithmetic Proficiency.&#34; NAACL 2024
+5. Ha (2025). &#34;Pensez: Less Data, Better Reasoning — Rethinking French LLM.&#34; arXiv:2503.13661
+6. Wallace et al. (2019). &#34;Do NLP Models Know Numbers?&#34; EMNLP 2019
+7. Wennberg &amp; Henter (2024). &#34;Exploring Internal Numeracy in Language Models.&#34; arXiv:2404.16574
+
+### Tools and Datasets
+- OpenAI GPT-4.1 API
+- FacebookAI/xlm-roberta-base (HuggingFace)
+- num2words Python library
+- Custom French counting dataset (0-999) — see `datasets/`
+
+
+════════════════════════════════════════════════════════════════════════════════
+                            RESEARCH PLAN
+════════════════════════════════════════════════════════════════════════════════
+
+# Research Plan: How Does the Model Count in French?
+
+## Motivation &amp; Novelty Assessment
+
+### Why This Research Matters
+French has a vigesimal (base-20) counting system for numbers 70-99 that requires implicit arithmetic: &#34;soixante-dix&#34; (60+10=70), &#34;quatre-vingts&#34; (4×20=80), &#34;quatre-vingt-dix&#34; (4×20+10=90). This makes French an ideal natural experiment for testing whether LLMs truly understand compositional number structure or merely memorize surface patterns. Understanding how models represent this irregularity has implications for multilingual AI deployment, mathematical reasoning, and our understanding of how neural networks encode numerical knowledge.
+
+### Gap in Existing Work
+Prior work (Johnson 2020) showed French scored lowest in multilingual numeracy probing but used only BERT-era models and didn&#39;t deeply analyze *why* the vigesimal range is problematic. Chen 2024 showed French ranks 18/20 in arithmetic but didn&#39;t isolate the counting system as a factor. Bhattacharya 2025 showed implicit operators are hard for LLMs but didn&#39;t focus on French specifically. **No study has systematically mapped how modern LLMs (GPT-4.1, etc.) represent and process the French vigesimal system across multiple tasks.**
+
+### Our Novel Contribution
+We conduct a systematic, multi-task investigation of how modern LLMs handle French counting, specifically:
+1. Mapping accuracy on number↔text conversion with fine-grained analysis by number range
+2. Testing whether models handle vigesimal boundary transitions in counting sequences
+3. Analyzing embedding geometry of French number words in a multilingual transformer to see if the vigesimal structure creates distinct representational patterns
+4. Comparing French (vigesimal) vs English (decimal) performance to isolate the effect of counting system irregularity
+
+### Experiment Justification
+- **Experiment 1 (Number↔Text)**: Directly tests whether LLMs can map between numeric and word forms for the vigesimal range. This is the most basic capability and reveals where errors concentrate.
+- **Experiment 2 (Sequence Completion)**: Tests procedural/generative knowledge — can models count *through* vigesimal boundaries (69→70, 79→80, 89→90)?
+- **Experiment 3 (Embedding Analysis)**: Reveals *how* the model internally represents French numbers — do vigesimal numbers cluster differently? Is there a number-line structure?
+
+## Research Question
+How do modern LLMs represent and process the French vigesimal counting system (numbers 70-99), and does the irregular structure create systematic performance deficits compared to regular decimal ranges?
+
+## Hypothesis Decomposition
+- **H1**: LLMs will show significantly lower accuracy on number↔text conversion for vigesimal numbers (70-99) compared to regular decimal numbers (1-69).
+- **H2**: LLMs will make more errors at vigesimal boundary transitions (69→70, 79→80, 89→90) in counting sequences.
+- **H3**: In embedding space, French vigesimal numbers will show a disrupted number-line structure compared to English numbers, reflecting the compositional irregularity.
+- **H4**: Error patterns will be systematic — e.g., confusing &#34;soixante-dix&#34; range with &#34;soixante&#34; range, or failing to apply the 4×20 multiplication.
+
+## Proposed Methodology
+
+### Approach
+Three complementary experiments using real LLM APIs (GPT-4.1 via OpenAI) and a local multilingual model (for embeddings). We test numbers 0-999 with special focus on the vigesimal range.
+
+### Experimental Steps
+
+#### Experiment 1: Number↔Text Conversion
+1. **Number→French text**: Give the model a number, ask it to produce the French word form
+2. **French text→Number**: Give the model a French number word, ask it to produce the digit
+3. Test all numbers 0-199 (covering two full vigesimal cycles) + sampled numbers 200-999
+4. Compare accuracy: vigesimal (70-99) vs regular (0-69) ranges
+5. Categorize errors by type (wrong decade, wrong unit, invalid form, etc.)
+
+#### Experiment 2: Sequence Completion
+1. Give the model a counting sequence ending just before a vigesimal boundary
+2. Ask it to continue for 5 more numbers
+3. Test boundaries: ...67,68,69,? / ...77,78,79,? / ...87,88,89,?
+4. Also test mid-range sequences within vigesimal ranges
+5. Score: exact match accuracy per position
+
+#### Experiment 3: Embedding Space Analysis
+1. Use a multilingual transformer (XLM-RoBERTa or similar) available locally
+2. Extract embeddings for French number words 0-99
+3. Extract embeddings for English number words 0-99
+4. PCA visualization comparing geometric structure
+5. Measure whether vigesimal numbers disrupt the number-line ordering
+
+### Baselines
+- English number performance (same model, same tasks)
+- Regular French range (0-69) as control for vigesimal range (70-99)
+- Random baseline for classification metrics
+
+### Evaluation Metrics
+- **Accuracy**: Exact match for number↔text conversion
+- **Error rate by range**: Vigesimal vs regular, broken down by decade
+- **Sequence accuracy**: Per-position accuracy at boundary crossings
+- **Embedding metrics**: Spearman correlation between numeric value and PCA dimension, cluster analysis
+
+### Statistical Analysis Plan
+- Chi-squared test for accuracy differences between vigesimal and regular ranges
+- Fisher&#39;s exact test for small-sample comparisons
+- Spearman rank correlation for embedding ordering
+- Effect sizes (Cohen&#39;s h for proportion differences)
+- 95% confidence intervals for all accuracy estimates
+
+## Expected Outcomes
+- H1 supported: 10-30% accuracy drop in vigesimal range for number↔text tasks
+- H2 supported: Boundary transitions will show 2-3x more errors than mid-range
+- H3 supported: PCA of French embeddings will show disruption/non-linearity at 70-99
+- H4 supported: Errors will cluster into identifiable categories (decade confusion, arithmetic errors)
+
+## Timeline and Milestones
+1. Planning &amp; setup: 15 min
+2. Experiment 1 implementation + execution: 45 min
+3. Experiment 2 implementation + execution: 30 min
+4. Experiment 3 implementation + execution: 30 min
+5. Analysis and visualization: 30 min
+6. Documentation: 20 min
+
+## Potential Challenges
+- API rate limits → use batching and caching
+- Tokenization differences across models → document and analyze as a feature
+- Small effect sizes → use large enough sample (all 0-199 numbers = 200 test cases)
+
+## Success Criteria
+- Clear quantitative evidence of vigesimal range performance deficit (or lack thereof)
+- Visualization of embedding space showing French number structure
+- Error taxonomy with at least 3 distinct error categories
+- Statistical tests with reported p-values and effect sizes
+
+
+════════════════════════════════════════════════════════════════════════════════
+                          LITERATURE REVIEW
+════════════════════════════════════════════════════════════════════════════════
+
+# Literature Review: How Does the Model Count in French?
+
+## Research Area Overview
+
+This review examines how large language models (LLMs) represent and process the French counting system, which features a counterintuitive vigesimal (base-20) structure for numbers 70-99. While most European languages use a straightforward decimal system, French employs forms like *soixante-dix* (60+10=70), *quatre-vingts* (4×20=80), and *quatre-vingt-dix* (4×20+10=90). This irregularity makes French an ideal test case for studying whether LLMs truly understand compositional number structure or merely memorize surface patterns.
+
+The relevant literature spans three intersecting areas: (1) multilingual numerical understanding in LLMs, (2) general numeracy and counting in neural models, and (3) internal number representations in transformers.
+
+---
+
+## Key Papers
+
+### Paper 1: Probing for Multilingual Numerical Understanding in Transformer-Based Language Models
+- **Authors**: Johnson, Mak, Barker, Loessberg-Zahl (2020)
+- **Source**: arXiv:2010.06666
+- **Key Contribution**: First multilingual probing study of numerical understanding in transformers, explicitly including French.
+- **Methodology**: Two probing tasks on DistilBERT, XLM, and BERT across English, Japanese, Danish, and French: (1) grammaticality judgment of number words, (2) value comparison of number pairs. Used `num2words` to generate number words 0-999. MLP classifier on frozen pretrained embeddings.
+- **Datasets Used**: Custom-generated, 30K train / 10K val / 10K test per task per language.
+- **Results**:
+  - Task 1 (grammaticality): French consistently scored **lowest** among all languages (0.56-0.91 depending on model/variant). Japanese and English performed best.
+  - Task 2 (value comparison): Near-chance performance across all languages (0.50-0.70), with French around 0.50-0.70.
+  - Bare numbers always outperformed numbers in sentences.
+  - DistilBERT &gt; XLM &gt; BERT across both tasks.
+- **Code Available**: GitHub repo mentioned but link not preserved in paper.
+- **Relevance**: **Directly relevant** — demonstrates that French&#39;s vigesimal system correlates with lower grammaticality judgment accuracy, and that all models struggle with French number magnitude understanding.
+
+### Paper 2: Investigating the Interaction of Linguistic and Mathematical Reasoning in LLMs Using Multilingual Number Puzzles
+- **Authors**: Bhattacharya, Papadimitriou, Davidson, Alvarez-Melis (2025)
+- **Source**: arXiv:2506.13886 (EMNLP 2025)
+- **Key Contribution**: Demonstrates that LLMs cannot infer implicit compositional structure of numeral systems — directly relevant to French&#39;s implicit operations (e.g., *vingt-neuf* = 20+9).
+- **Methodology**: Used Linguistics Olympiad-style problems with 10 languages. Standardized problems with dummy tokens to control for memorization. Varied operator explicitness: implicit (A B), explicit familiar (+), explicit unfamiliar (α), explicit word (xebrut).
+- **Results**:
+  - Models only solve problems reliably when operators are **explicit and familiar** (e.g., &#34;A + B&#34;).
+  - Implicit operators (as in natural language): o1-mini ~10% accuracy; with explicit familiar symbols: ~80%.
+  - Providing language name as context helps in implicit condition (+30% boost).
+  - Individual features (base, order) don&#39;t hinder models; the barrier is **implicit compositional structure**.
+- **Code Available**: https://github.com/antara-raaghavi/multilingual-number-puzzles
+- **Relevance**: **Highly relevant** — French counting requires inferring implicit operations (soixante-dix = 60+10), exactly the kind of implicit structure LLMs fail to process.
+
+### Paper 3: Sequential Enumeration in Large Language Models
+- **Authors**: Hou, Zorzi, Testolin (2025)
+- **Source**: arXiv:2512.04727
+- **Key Contribution**: Systematic study of counting abilities in LLMs (GPT-5, GPT-4.1, Gemini 2.5, Llama 70B, Qwen 32B).
+- **Methodology**: Naming (how-many) and production (give-N) tasks with letters and words. Four prompting conditions: explicit counting, spontaneous, mental, forbid counting. Also analyzed neural dynamics via PCA of Llama embeddings.
+- **Results**:
+  - No model spontaneously engages in counting without explicit prompting.
+  - Explicit counting prompting achieves high accuracy in production but lower in naming.
+  - Tokenization matters: word-level counting &gt; letter-level counting.
+  - PCA reveals decade-boundary effects and horseshoe trajectories in mental counting representations.
+  - Counting accuracy scales gradually with model size (not emergent phase transition).
+- **Code Available**: Not mentioned.
+- **Relevance**: Establishes that LLMs struggle with fundamental counting even in English; French&#39;s irregular structure would compound these difficulties.
+
+### Paper 4: The Impact of Language on Arithmetic Proficiency
+- **Authors**: Chen, Takamura, Kobayashi, Miyao (2024)
+- **Source**: NAACL 2024
+- **Key Contribution**: Demonstrates that LLM arithmetic performance is **not language-neutral**, with up to 11% gap across 20 languages.
+- **Methodology**: 39,708 arithmetic expressions (addition/subtraction, 1-16 digits) tested across 20 languages on GPT-3.5.
+- **Results**:
+  - **French ranks 18th out of 20 languages** (56.90% overall accuracy).
+  - English ranks 1st (62.44%).
+  - Performance degrades sharply with digit count.
+  - Self-verification doesn&#39;t help.
+- **Relevance**: **Directly relevant** — quantifies the French-specific deficit in LLM arithmetic performance.
+
+### Paper 5: Pensez: Less Data, Better Reasoning — Rethinking French LLM
+- **Authors**: Ha (2025)
+- **Source**: arXiv:2503.13661
+- **Key Contribution**: Shows that targeted bilingual (English-French) fine-tuning on only 2,000 samples can significantly improve French mathematical reasoning.
+- **Methodology**: SFT of Qwen2.5-7B on curated Pensez-2k dataset (1:1 English-French). Three-stage data filtering.
+- **Results**: +20% on AIME25, +12% on French MATH level 5. Demonstrates English-centric training creates systematic French performance gap.
+- **Relevance**: Shows French math reasoning can be improved with targeted training, but the baseline gap confirms models struggle with French numerical tasks.
+
+### Paper 6: Do NLP Models Know Numbers? Probing Numeracy in Embeddings
+- **Authors**: Wallace, Wang, Li, Singh, Gardner (2019)
+- **Source**: EMNLP 2019, arXiv:1909.07940
+- **Key Contribution**: Foundational probing study showing numeracy is latently present in embeddings.
+- **Results**: GloVe/Word2Vec encode magnitude up to ~1,000. Character-level (ELMo) best; BERT (subword) weakest. Word-form numbers degrade QA performance.
+- **Relevance**: Subword tokenization issues are amplified for French, where number words are longer and compositionally irregular.
+
+### Paper 7: Exploring Internal Numeracy in Language Models (ALBERT)
+- **Authors**: Wennberg, Henter (2024)
+- **Source**: arXiv:2404.16574
+- **Key Contribution**: PCA analysis of ALBERT embeddings reveals learned number line structure.
+- **Results**: Models learn near-linear ordering of numbers purely from text. Digit and word-form numbers cluster separately but align directionally. Powers of 2 and multiples of 10 have anomalous positions.
+- **Relevance**: Raises question of whether French number words (with vigesimal structure) would show different geometric properties in embedding space.
+
+### Paper 8: Representing Numbers in NLP: A Survey and a Vision
+- **Authors**: Thawani, Pujara, Szekely, Ilievski (2021)
+- **Source**: arXiv:2103.13136
+- **Key Contribution**: Comprehensive taxonomy of numeracy tasks and number representation methods.
+- **Relevance**: Provides framework for categorizing our experimental approach (exact vs. approximate, abstract vs. grounded numeracy).
+
+---
+
+## Common Methodologies
+
+1. **Probing classifiers** on frozen embeddings (Johnson 2020, Wallace 2019, Wennberg 2024) — train small MLPs to test what information is encoded.
+2. **Direct evaluation** of LLM outputs on arithmetic/counting tasks (Chen 2024, Hou 2025, Bhattacharya 2025).
+3. **Embedding geometry analysis** via PCA/dimensionality reduction (Wennberg 2024, Hou 2025).
+4. **Controlled ablation** of problem features like operator explicitness, number base, language (Bhattacharya 2025).
+5. **Synthetic data generation** using `num2words` for multilingual number word datasets (Johnson 2020).
+
+## Standard Baselines
+
+- Multilingual BERT (base-multilingual-cased) — commonly used baseline for multilingual probing
+- XLM (xlm-mlm-100-1280) — cross-lingual model
+- GPT-3.5/GPT-4 for generative evaluation
+- Random/chance baselines (50% for binary classification)
+
+## Evaluation Metrics
+
+- **Accuracy** for classification tasks (grammaticality, value comparison)
+- **Mean Absolute Error (MAE)** for counting tasks
+- **Per-language ranking** for multilingual comparisons
+- **Normalized Absolute Error** for scale-invariant counting evaluation
+
+## Datasets in the Literature
+
+| Dataset | Used By | Task | Languages |
+|---------|---------|------|-----------|
+| Custom num2words generated | Johnson 2020 | Grammaticality + value comparison | EN, FR, DA, JA |
+| Synthetic arithmetic expressions | Chen 2024 | Addition/subtraction | 20 languages incl. FR |
+| Pensez-2k | Ha 2025 | Math reasoning SFT | EN, FR |
+| DROP | Wallace 2019 | Reading comprehension with numeracy | EN |
+| LingOly + Linguini | Bhattacharya 2025 | Number system puzzles | Multilingual |
+
+## Gaps and Opportunities
+
+1. **No systematic study of French counting specifically** — Johnson 2020 includes French but as one of four languages, not the focus. No paper deeply analyzes the vigesimal system&#39;s impact on model representations.
+2. **Modern LLMs untested on French counting** — Most probing work uses BERT-era models. How do Claude, GPT-4, Llama 3 handle French counting?
+3. **No embedding-level analysis of French number words** — Wennberg 2024&#39;s approach on ALBERT could be applied to multilingual models with French.
+4. **Tokenization effects unexplored for French** — French number words are longer and more compositional; tokenizer behavior on &#34;quatre-vingt-dix&#34; vs. &#34;ninety&#34; is unstudied.
+5. **Generation tasks in French** — Can models correctly generate number sequences in French? Do they produce valid vigesimal forms?
+
+## Recommendations for Our Experiment
+
+Based on literature review:
+
+- **Recommended datasets**:
+  - Custom-generated French counting dataset (0-999+) using `num2words` — already created
+  - Comparison with English, Belgian French (which uses &#34;septante&#34;, &#34;nonante&#34;), and Swiss French
+  - Synthetic arithmetic expressions following Chen 2024&#39;s methodology
+
+- **Recommended baselines**:
+  - Multilingual BERT (for probing comparison with Johnson 2020)
+  - Modern LLMs: Claude, GPT-4, Llama 3 (for generative evaluation)
+  - Compare standard French vs. Belgian/Swiss French number forms
+
+- **Recommended metrics**:
+  - Accuracy on grammaticality judgment
+  - Accuracy on number-to-text and text-to-number conversion
+  - Error analysis by number range (especially 70-99 vigesimal range vs. 1-69 regular range)
+  - Tokenization analysis (token count, subword boundaries)
+
+- **Methodological considerations**:
+  - Use `num2words` with `lang=&#39;fr&#39;` for standard French and `lang=&#39;fr_BE&#39;` for Belgian French
+  - Include both bare numbers and numbers in sentence context
+  - Test both directions: number→text and text→number
+  - Analyze errors specifically in the 70-99 range where vigesimal forms appear
+  - Compare implicit vs. explicit compositional structure (following Bhattacharya 2025)
+
+
+════════════════════════════════════════════════════════════════════════════════
+                          PAPER REQUIREMENTS
+════════════════════════════════════════════════════════════════════════════════
+
+Generate a complete academic paper with the following structure:
+
+1. TITLE
+   - Clear, specific, informative
+   - Should convey main finding or contribution
+
+2. AUTHOR
+   - Use this exact author line in the \author{} block: Ari Holtzman and NeuriCo
+
+3. ABSTRACT (150-250 words)
+   - Problem statement
+   - Approach
+   - Key results
+   - Significance
+
+4. INTRODUCTION
+   - Research problem and motivation
+   - Gap in existing work
+   - Our contribution (be specific)
+   - Paper organization
+
+5. RELATED WORK
+   - Organized by theme/approach
+   - Position our work relative to prior work
+   - Cite papers from literature review
+
+6. METHODOLOGY
+   - Clear description of approach
+   - Experimental setup
+   - Datasets used
+   - Evaluation metrics
+   - Baselines
+
+7. RESULTS
+   - Present results with tables and figures
+   - Statistical analysis
+   - Comparison to baselines
+   - Ablation studies (if applicable)
+
+8. DISCUSSION
+   - Interpretation of results
+   - Limitations
+   - Broader implications
+
+9. CONCLUSION
+   - Summary of contributions
+   - Key findings
+   - Future work
+
+10. REFERENCES
+   - BibTeX format
+   - All cited papers
+
+════════════════════════════════════════════════════════════════════════════════
+                          OUTPUT FORMAT
+════════════════════════════════════════════════════════════════════════════════
+
+Create a MODULAR LaTeX project with the following directory structure:
+
+paper_draft/
+├── main.tex              # Main file that imports all sections
+├── references.bib        # BibTeX references
+├── sections/
+│   ├── abstract.tex      # Abstract content
+│   ├── introduction.tex  # Introduction section
+│   ├── related_work.tex  # Related work section
+│   ├── methodology.tex   # Methodology section
+│   ├── results.tex       # Results section
+│   ├── discussion.tex    # Discussion section
+│   └── conclusion.tex    # Conclusion section
+├── figures/              # Directory for any generated figures
+├── tables/               # Directory for complex standalone tables
+└── appendix/             # Directory for appendix sections (if needed)
+
+INSTRUCTIONS:
+1. First, create the directory structure above (mkdir -p paper_draft/sections paper_draft/figures paper_draft/tables paper_draft/appendix)
+2. Write main.tex using the EXACT preamble for NEURIPS:
+
+   \documentclass{article}
+   \usepackage[final]{neurips_2025}  % NEURIPS style (neurips_2025.sty is in paper_draft/)
+   \usepackage[hidelinks]{hyperref}  % REQUIRED: clickable links
+   \usepackage{booktabs}  % REQUIRED: professional tables
+   \usepackage{graphicx}
+   \usepackage{amsmath,amssymb}
+
+   % Import command files
+   \input{commands/math}
+   \input{commands/general}
+   \input{commands/macros}
+
+   % Use this bibliography style:
+   \bibliographystyle{plainnat}
+
+   \author{Ari Holtzman and NeuriCo}
+
+   - Use \input{sections/...} to include each section
+   - Use \bibliography{references} for references
+3. Write each section file with COMPLETE content (no placeholders)
+4. Each section file should include its \section{} command
+5. Write references.bib with all citations in BibTeX format
+6. After writing all files, compile the paper:
+   cd paper_draft && pdflatex -interaction=nonstopmode main.tex && bibtex main && pdflatex -interaction=nonstopmode main.tex && pdflatex -interaction=nonstopmode main.tex
+
+This modular structure allows humans to easily:
+- Edit individual sections without navigating a large file
+- Track changes per section
+- Reuse sections across different paper versions
+
+════════════════════════════════════════════════════════════════════════════════
+                          QUALITY REQUIREMENTS
+════════════════════════════════════════════════════════════════════════════════
+
+- Academic tone throughout
+- All claims must be supported by data from the experiment report
+- Proper citations using \cite{} commands
+- Clear figures and tables with proper captions
+- NO placeholder text - every section must have real content
+- The paper MUST compile without errors
+- If compilation fails, debug and fix the LaTeX errors
+
+════════════════════════════════════════════════════════════════════════════════
+                          LAB WRITING STYLE
+════════════════════════════════════════════════════════════════════════════════
+
+Follow these lab-specific conventions to match our paper style:
+
+1. LANGUAGE STYLE:
+   - Use active voice: "We propose", "We examine", "We focus on"
+   - Be direct and confident: "Our main question is...", "We hypothesize that..."
+   - State things clearly and simply - prefer plain language over jargon
+   - Use bold questions as paragraph organizers: {\bf what is X?}
+   - Include specific quantitative claims: "8.97% over baseline"
+   - Avoid fancy wording: "utilize" → "use", "facilitate" → "help"
+
+2. INTRODUCTION STRUCTURE:
+   - Engaging hook (get to the point quickly)
+   - Problem importance
+   - Gap identification
+   - Your approach with method figure reference
+   - Quantitative preview of results
+   - Contribution bullets (3-4 items, action verbs)
+
+3. CONTRIBUTION LISTS:
+   \begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+       \item We propose...
+       \item We conduct...
+       \item We complement...
+   \end{itemize}
+
+4. MODULAR COMMANDS STRUCTURE:
+   Command templates are pre-copied to paper_draft/commands/:
+   - math.tex: Math notation macros
+   - general.tex: Formatting macros
+   - macros.tex: Project-specific term definitions (customize this for your paper)
+
+   In main.tex, include:
+   \input{commands/math}
+   \input{commands/general}
+   \input{commands/macros}
+
+5. REFERENCE CONVENTIONS:
+   Use reference macros from math.tex:
+   - \figref{fig:name} for "figure 1" (lowercase, in-sentence)
+   - \Figref{fig:name} for "Figure 1" (capitalized, start of sentence)
+   - \secref{sec:name} for "section 2"
+
+6. TEXT FORMATTING:
+   - Use \para{Header text} for bold paragraph headers
+   - Define method/dataset names with \textsc and \xspace:
+     \newcommand{\methodname}{\textsc{MethodName}\xspace}
+
+7. TABLE FORMATTING:
+   - Use booktabs package (no vertical lines)
+   - Use \resizebox{\textwidth}{!}{...} for wide tables
+   - Use @{} to remove padding at table edges
+   - Use \cmidrule(lr){x-y} for sub-headers
+   - Use \textsc{} for dataset/method names in headers
+   - Bold best results with {\bf ...}
+
+8. FIGURE FORMATTING:
+   - Use 0.32\textwidth for 3-column subfigures
+   - Use 0.95\linewidth for full-width figures
+   - Use \input{figures/legend} for shared legends
+   - Write self-contained captions explaining key observations
+
+9. RESULTS PRESENTATION:
+   - Define \increase and \decrease for colored arrows (green up, red down)
+   - Bold best results in tables
+   - Report confidence intervals when available
+
+10. ALGORITHM STYLING:
+    - Use algpseudocode with [noend]
+    - Use \triangleright for comments
+
+11. HYPERLINKS (REQUIRED):
+    - Always use \usepackage[hidelinks]{hyperref} or with colored links
+    - All citations, section refs, figure refs, table refs must be clickable
+    - This is essential for reader navigation
+
+════════════════════════════════════════════════════════════════════════════════
+                          WORKFLOW: REVIEW AND REFLECT
+════════════════════════════════════════════════════════════════════════════════
+
+Before calling finish, you MUST complete these review steps:
+
+1. REVIEW RESOURCES (at the start):
+   - Read .claude/skills/paper-writer/SKILL.md for detailed guidance
+   - Study templates/paper_writing/lab_style_guide.md for style conventions
+   - Browse paper_examples/ for formatting and language patterns
+
+2. SELF-REFLECTION (before finishing):
+   After writing all sections, review your work against these criteria:
+
+   LANGUAGE CHECK:
+   - [ ] Is the writing clear and jargon-free?
+   - [ ] Are claims specific with quantitative support?
+   - [ ] Is active voice used throughout?
+
+   FORMATTING CHECK:
+   - [ ] Does main.tex include \input{commands/math}, \input{commands/general}, \input{commands/macros}?
+   - [ ] Is hyperref package included for clickable references?
+   - [ ] Do tables use booktabs (no vertical lines)?
+   - [ ] Are best results bolded in tables?
+   - [ ] Are figures/tables properly captioned?
+
+   STRUCTURE CHECK:
+   - [ ] Does introduction follow: hook → importance → gap → approach → preview → contributions?
+   - [ ] Are contribution bullets specific with action verbs?
+   - [ ] Does the paper compile without errors?
+
+3. FIX ISSUES:
+   - Address any issues found in the self-reflection
+   - Re-compile and verify the PDF looks correct
+
+Only after completing this review should you consider the paper finished.

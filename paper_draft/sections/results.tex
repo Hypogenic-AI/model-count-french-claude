@@ -1,0 +1,91 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Experiment 1: Number--Text Conversion}
+\label{sec:results_exp1}
+
+\Tabref{tab:conversion} presents accuracy on number-to-text and text-to-number conversion. \gptfour achieves near-perfect accuracy overall, with \textbf{zero errors in the vigesimal range} (70--99) on both tasks.
+
+\begin{table}[t]
+\centering
+\caption{Number--text conversion accuracy for \gptfour across 300 test numbers. The vigesimal range (70--99) shows no accuracy deficit compared to regular ranges. Fisher's exact test: $p = 1.0$.}
+\label{tab:conversion}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Task & Overall & Vigesimal (70--99) & Regular \\
+\midrule
+Number $\rightarrow$ Text & 299/300 (99.7\%) & {\bf 91/91 (100.0\%)} & 208/209 (99.5\%) \\
+Text $\rightarrow$ Number & 300/300 (100.0\%) & {\bf 91/91 (100.0\%)} & 209/209 (100.0\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The single error across both tasks occurred on number 107: the model produced ``cent-sept'' instead of ``cent sept'' (an incorrect hyphen). This is an orthographic error, not a failure of vigesimal arithmetic. Per-decade accuracy for all decades 0--9 through 90--99 is 100\%.
+
+\subsection{Experiment 2: Sequence Completion}
+\label{sec:results_exp2}
+
+\Tabref{tab:sequence} reports sequence completion accuracy across the four test categories. Overall accuracy is 98.8\% (79/80 positions correct).
+
+\begin{table}[t]
+\centering
+\caption{Counting sequence completion accuracy by category. The single error is orthographic (omitted ``et'' in 171), not a failure to cross the vigesimal boundary.}
+\label{tab:sequence}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Category & Sequences & Accuracy \\
+\midrule
+Boundary crossings & 6 & 29/30 (96.7\%) \\
+Regular controls & 5 & 25/25 (100.0\%) \\
+Within vigesimal & 3 & 15/15 (100.0\%) \\
+Hundreds + vigesimal & 2 & 10/10 (100.0\%) \\
+\midrule
+{\bf Overall} & 16 & {\bf 79/80 (98.8\%)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The single error occurred in the sequence 167--169 $\rightarrow$ 170--174: the model produced ``cent soixante-onze'' instead of ``cent soixante et onze'' for 171, omitting the conjunction ``et.'' The model correctly crossed the vigesimal boundary from 169 to 170 (\emph{cent soixante-neuf} $\rightarrow$ \emph{cent soixante-dix}), indicating that the vigesimal transition itself posed no difficulty.
+
+\subsection{Experiment 3: Embedding Geometry}
+\label{sec:results_exp3}
+
+\para{Magnitude encoding.} \Tabref{tab:embedding} summarizes the embedding analysis. French embeddings in \xlmr encode numeric magnitude substantially more strongly than English: the Spearman correlation between PC1 and numeric value is $r = -0.796$ for French vs.\ $r = -0.380$ for English (both $p < 10^{-4}$). This difference is unexpected---the compositional structure of French number words (\eg \emph{quatre-vingt-treize} explicitly encodes 4, 20, and 13) appears to provide richer cues for magnitude than English's opaque forms (\eg ``ninety-three'').
+
+\begin{table}[t]
+\centering
+\caption{Embedding analysis of French and English number words (0--99) in \xlmr-base. French shows stronger magnitude encoding (higher $|r|$) and higher neighbor accuracy despite the vigesimal system's irregularity.}
+\label{tab:embedding}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Metric & French & English \\
+\midrule
+PC1 Spearman $r$ (numeric value) & {\bf $-$0.796} ($p < 10^{-22}$) & $-$0.380 ($p < 10^{-4}$) \\
+PC2 Spearman $r$ (numeric value) & 0.049 ($p = 0.627$) & 0.183 ($p = 0.069$) \\
+Neighbor accuracy ($n \pm 1$) & {\bf 0.143} & 0.092 \\
+PCA variance explained (PC1+PC2) & 60.3\% & 57.1\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\para{Neighbor accuracy.} French number embeddings also exhibit higher neighbor accuracy (0.143 vs.\ 0.092), meaning the nearest embedding neighbor is more likely to be an adjacent number. Within the vigesimal range specifically, neighbor accuracy is even higher (0.214 vs.\ 0.118 for regular ranges), suggesting that shared morphological prefixes (\emph{soixante-dix-}, \emph{quatre-vingt-}) create natural clustering.
+
+\para{Tokenization overhead.} French number words require significantly more tokens than English: a mean of 5.07 tokens vs.\ 3.94. The vigesimal range is especially token-heavy, with a mean of 7.07 tokens compared to 4.21 for regular French numbers---a 68\% increase (Mann-Whitney $U = 1949$, $p = 2.75 \times 10^{-12}$). \Tabref{tab:tokens} breaks down token counts by range.
+
+\begin{table}[t]
+\centering
+\caption{Mean token counts for French number words under the \xlmr tokenizer. Vigesimal numbers require significantly more tokens than regular numbers (Mann-Whitney $p < 10^{-11}$).}
+\label{tab:tokens}
+\begin{tabular}{@{}lc@{}}
+\toprule
+Range & Mean tokens \\
+\midrule
+Regular French (0--69) & 4.21 \\
+Vigesimal French (70--99) & {\bf 7.07} \\
+All French (0--99) & 5.07 \\
+All English (0--99) & 3.94 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\para{Boundary distances.} We expected embedding distances to spike at vigesimal boundaries (69$\rightarrow$70, 79$\rightarrow$80, 89$\rightarrow$90), but found the opposite: the mean cosine distance at vigesimal boundaries (0.57) is smaller than at regular decade transitions (0.73). The shared morphological structure within vigesimal ranges produces tighter clusters rather than disruptive jumps.

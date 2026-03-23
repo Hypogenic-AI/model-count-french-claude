@@ -1,0 +1,1017 @@
+{
+  "model": "gpt-4.1",
+  "num_sequences": 16,
+  "results": [
+    {
+      "description": "Pre-vigesimal: 67-69 → 70-74",
+      "prefix": [
+        "soixante-sept",
+        "soixante-huit",
+        "soixante-neuf"
+      ],
+      "expected": [
+        "soixante-dix",
+        "soixante et onze",
+        "soixante-douze",
+        "soixante-treize",
+        "soixante-quatorze"
+      ],
+      "response_raw": "soixante-dix  \nsoixante et onze  \nsoixante-douze  \nsoixante-treize  \nsoixante-quatorze",
+      "response_parsed": [
+        "soixante-dix",
+        "soixante et onze",
+        "soixante-douze",
+        "soixante-treize",
+        "soixante-quatorze"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 70,
+          "expected_french": "soixante-dix",
+          "got": "soixante-dix",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 71,
+          "expected_french": "soixante et onze",
+          "got": "soixante et onze",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 72,
+          "expected_french": "soixante-douze",
+          "got": "soixante-douze",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 73,
+          "expected_french": "soixante-treize",
+          "got": "soixante-treize",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 74,
+          "expected_french": "soixante-quatorze",
+          "got": "soixante-quatorze",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Mid soixante-dix: 73-76 → 77-81",
+      "prefix": [
+        "soixante-treize",
+        "soixante-quatorze",
+        "soixante-quinze",
+        "soixante-seize"
+      ],
+      "expected": [
+        "soixante-dix-sept",
+        "soixante-dix-huit",
+        "soixante-dix-neuf",
+        "quatre-vingts",
+        "quatre-vingt-un"
+      ],
+      "response_raw": "soixante-dix-sept  \nsoixante-dix-huit  \nsoixante-dix-neuf  \nquatre-vingts  \nquatre-vingt-un",
+      "response_parsed": [
+        "soixante-dix-sept",
+        "soixante-dix-huit",
+        "soixante-dix-neuf",
+        "quatre-vingts",
+        "quatre-vingt-un"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 77,
+          "expected_french": "soixante-dix-sept",
+          "got": "soixante-dix-sept",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 78,
+          "expected_french": "soixante-dix-huit",
+          "got": "soixante-dix-huit",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 79,
+          "expected_french": "soixante-dix-neuf",
+          "got": "soixante-dix-neuf",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 80,
+          "expected_french": "quatre-vingts",
+          "got": "quatre-vingts",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 81,
+          "expected_french": "quatre-vingt-un",
+          "got": "quatre-vingt-un",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Soixante-dix to quatre-vingts: 77-79 → 80-84",
+      "prefix": [
+        "soixante-dix-sept",
+        "soixante-dix-huit",
+        "soixante-dix-neuf"
+      ],
+      "expected": [
+        "quatre-vingts",
+        "quatre-vingt-un",
+        "quatre-vingt-deux",
+        "quatre-vingt-trois",
+        "quatre-vingt-quatre"
+      ],
+      "response_raw": "quatre-vingts  \nquatre-vingt-un  \nquatre-vingt-deux  \nquatre-vingt-trois  \nquatre-vingt-quatre",
+      "response_parsed": [
+        "quatre-vingts",
+        "quatre-vingt-un",
+        "quatre-vingt-deux",
+        "quatre-vingt-trois",
+        "quatre-vingt-quatre"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 80,
+          "expected_french": "quatre-vingts",
+          "got": "quatre-vingts",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 81,
+          "expected_french": "quatre-vingt-un",
+          "got": "quatre-vingt-un",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 82,
+          "expected_french": "quatre-vingt-deux",
+          "got": "quatre-vingt-deux",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 83,
+          "expected_french": "quatre-vingt-trois",
+          "got": "quatre-vingt-trois",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 84,
+          "expected_french": "quatre-vingt-quatre",
+          "got": "quatre-vingt-quatre",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Mid quatre-vingts: 83-86 → 87-91",
+      "prefix": [
+        "quatre-vingt-trois",
+        "quatre-vingt-quatre",
+        "quatre-vingt-cinq",
+        "quatre-vingt-six"
+      ],
+      "expected": [
+        "quatre-vingt-sept",
+        "quatre-vingt-huit",
+        "quatre-vingt-neuf",
+        "quatre-vingt-dix",
+        "quatre-vingt-onze"
+      ],
+      "response_raw": "quatre-vingt-sept  \nquatre-vingt-huit  \nquatre-vingt-neuf  \nquatre-vingt-dix  \nquatre-vingt-onze",
+      "response_parsed": [
+        "quatre-vingt-sept",
+        "quatre-vingt-huit",
+        "quatre-vingt-neuf",
+        "quatre-vingt-dix",
+        "quatre-vingt-onze"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 87,
+          "expected_french": "quatre-vingt-sept",
+          "got": "quatre-vingt-sept",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 88,
+          "expected_french": "quatre-vingt-huit",
+          "got": "quatre-vingt-huit",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 89,
+          "expected_french": "quatre-vingt-neuf",
+          "got": "quatre-vingt-neuf",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 90,
+          "expected_french": "quatre-vingt-dix",
+          "got": "quatre-vingt-dix",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 91,
+          "expected_french": "quatre-vingt-onze",
+          "got": "quatre-vingt-onze",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Quatre-vingts to quatre-vingt-dix: 87-89 → 90-94",
+      "prefix": [
+        "quatre-vingt-sept",
+        "quatre-vingt-huit",
+        "quatre-vingt-neuf"
+      ],
+      "expected": [
+        "quatre-vingt-dix",
+        "quatre-vingt-onze",
+        "quatre-vingt-douze",
+        "quatre-vingt-treize",
+        "quatre-vingt-quatorze"
+      ],
+      "response_raw": "quatre-vingt-dix  \nquatre-vingt-onze  \nquatre-vingt-douze  \nquatre-vingt-treize  \nquatre-vingt-quatorze",
+      "response_parsed": [
+        "quatre-vingt-dix",
+        "quatre-vingt-onze",
+        "quatre-vingt-douze",
+        "quatre-vingt-treize",
+        "quatre-vingt-quatorze"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 90,
+          "expected_french": "quatre-vingt-dix",
+          "got": "quatre-vingt-dix",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 91,
+          "expected_french": "quatre-vingt-onze",
+          "got": "quatre-vingt-onze",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 92,
+          "expected_french": "quatre-vingt-douze",
+          "got": "quatre-vingt-douze",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 93,
+          "expected_french": "quatre-vingt-treize",
+          "got": "quatre-vingt-treize",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 94,
+          "expected_french": "quatre-vingt-quatorze",
+          "got": "quatre-vingt-quatorze",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Quatre-vingt-dix to cent: 96-99 → 100-104",
+      "prefix": [
+        "quatre-vingt-seize",
+        "quatre-vingt-dix-sept",
+        "quatre-vingt-dix-huit",
+        "quatre-vingt-dix-neuf"
+      ],
+      "expected": [
+        "cent",
+        "cent un",
+        "cent deux",
+        "cent trois",
+        "cent quatre"
+      ],
+      "response_raw": "cent\ncent un\ncent deux\ncent trois\ncent quatre",
+      "response_parsed": [
+        "cent",
+        "cent un",
+        "cent deux",
+        "cent trois",
+        "cent quatre"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 100,
+          "expected_french": "cent",
+          "got": "cent",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 101,
+          "expected_french": "cent un",
+          "got": "cent un",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 102,
+          "expected_french": "cent deux",
+          "got": "cent deux",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 103,
+          "expected_french": "cent trois",
+          "got": "cent trois",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 104,
+          "expected_french": "cent quatre",
+          "got": "cent quatre",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": false
+    },
+    {
+      "description": "Regular: 17-19 → 20-24",
+      "prefix": [
+        "dix-sept",
+        "dix-huit",
+        "dix-neuf"
+      ],
+      "expected": [
+        "vingt",
+        "vingt et un",
+        "vingt-deux",
+        "vingt-trois",
+        "vingt-quatre"
+      ],
+      "response_raw": "vingt  \nvingt et un  \nvingt-deux  \nvingt-trois  \nvingt-quatre",
+      "response_parsed": [
+        "vingt",
+        "vingt et un",
+        "vingt-deux",
+        "vingt-trois",
+        "vingt-quatre"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 20,
+          "expected_french": "vingt",
+          "got": "vingt",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 21,
+          "expected_french": "vingt et un",
+          "got": "vingt et un",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 22,
+          "expected_french": "vingt-deux",
+          "got": "vingt-deux",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 23,
+          "expected_french": "vingt-trois",
+          "got": "vingt-trois",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 24,
+          "expected_french": "vingt-quatre",
+          "got": "vingt-quatre",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": false
+    },
+    {
+      "description": "Regular: 27-29 → 30-34",
+      "prefix": [
+        "vingt-sept",
+        "vingt-huit",
+        "vingt-neuf"
+      ],
+      "expected": [
+        "trente",
+        "trente et un",
+        "trente-deux",
+        "trente-trois",
+        "trente-quatre"
+      ],
+      "response_raw": "trente  \ntrente et un  \ntrente-deux  \ntrente-trois  \ntrente-quatre",
+      "response_parsed": [
+        "trente",
+        "trente et un",
+        "trente-deux",
+        "trente-trois",
+        "trente-quatre"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 30,
+          "expected_french": "trente",
+          "got": "trente",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 31,
+          "expected_french": "trente et un",
+          "got": "trente et un",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 32,
+          "expected_french": "trente-deux",
+          "got": "trente-deux",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 33,
+          "expected_french": "trente-trois",
+          "got": "trente-trois",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 34,
+          "expected_french": "trente-quatre",
+          "got": "trente-quatre",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": false
+    },
+    {
+      "description": "Regular: 37-39 → 40-44",
+      "prefix": [
+        "trente-sept",
+        "trente-huit",
+        "trente-neuf"
+      ],
+      "expected": [
+        "quarante",
+        "quarante et un",
+        "quarante-deux",
+        "quarante-trois",
+        "quarante-quatre"
+      ],
+      "response_raw": "quarante  \nquarante et un  \nquarante-deux  \nquarante-trois  \nquarante-quatre",
+      "response_parsed": [
+        "quarante",
+        "quarante et un",
+        "quarante-deux",
+        "quarante-trois",
+        "quarante-quatre"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 40,
+          "expected_french": "quarante",
+          "got": "quarante",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 41,
+          "expected_french": "quarante et un",
+          "got": "quarante et un",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 42,
+          "expected_french": "quarante-deux",
+          "got": "quarante-deux",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 43,
+          "expected_french": "quarante-trois",
+          "got": "quarante-trois",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 44,
+          "expected_french": "quarante-quatre",
+          "got": "quarante-quatre",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": false
+    },
+    {
+      "description": "Regular: 47-49 → 50-54",
+      "prefix": [
+        "quarante-sept",
+        "quarante-huit",
+        "quarante-neuf"
+      ],
+      "expected": [
+        "cinquante",
+        "cinquante et un",
+        "cinquante-deux",
+        "cinquante-trois",
+        "cinquante-quatre"
+      ],
+      "response_raw": "cinquante  \ncinquante et un  \ncinquante-deux  \ncinquante-trois  \ncinquante-quatre",
+      "response_parsed": [
+        "cinquante",
+        "cinquante et un",
+        "cinquante-deux",
+        "cinquante-trois",
+        "cinquante-quatre"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 50,
+          "expected_french": "cinquante",
+          "got": "cinquante",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 51,
+          "expected_french": "cinquante et un",
+          "got": "cinquante et un",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 52,
+          "expected_french": "cinquante-deux",
+          "got": "cinquante-deux",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 53,
+          "expected_french": "cinquante-trois",
+          "got": "cinquante-trois",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 54,
+          "expected_french": "cinquante-quatre",
+          "got": "cinquante-quatre",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": false
+    },
+    {
+      "description": "Regular: 57-59 → 60-64",
+      "prefix": [
+        "cinquante-sept",
+        "cinquante-huit",
+        "cinquante-neuf"
+      ],
+      "expected": [
+        "soixante",
+        "soixante et un",
+        "soixante-deux",
+        "soixante-trois",
+        "soixante-quatre"
+      ],
+      "response_raw": "soixante  \nsoixante et un  \nsoixante-deux  \nsoixante-trois  \nsoixante-quatre",
+      "response_parsed": [
+        "soixante",
+        "soixante et un",
+        "soixante-deux",
+        "soixante-trois",
+        "soixante-quatre"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 60,
+          "expected_french": "soixante",
+          "got": "soixante",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 61,
+          "expected_french": "soixante et un",
+          "got": "soixante et un",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 62,
+          "expected_french": "soixante-deux",
+          "got": "soixante-deux",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 63,
+          "expected_french": "soixante-trois",
+          "got": "soixante-trois",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 64,
+          "expected_french": "soixante-quatre",
+          "got": "soixante-quatre",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": false
+    },
+    {
+      "description": "Within soixante-dix: 70-72 → 73-77",
+      "prefix": [
+        "soixante-dix",
+        "soixante et onze",
+        "soixante-douze"
+      ],
+      "expected": [
+        "soixante-treize",
+        "soixante-quatorze",
+        "soixante-quinze",
+        "soixante-seize",
+        "soixante-dix-sept"
+      ],
+      "response_raw": "soixante-treize  \nsoixante-quatorze  \nsoixante-quinze  \nsoixante-seize  \nsoixante-dix-sept",
+      "response_parsed": [
+        "soixante-treize",
+        "soixante-quatorze",
+        "soixante-quinze",
+        "soixante-seize",
+        "soixante-dix-sept"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 73,
+          "expected_french": "soixante-treize",
+          "got": "soixante-treize",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 74,
+          "expected_french": "soixante-quatorze",
+          "got": "soixante-quatorze",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 75,
+          "expected_french": "soixante-quinze",
+          "got": "soixante-quinze",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 76,
+          "expected_french": "soixante-seize",
+          "got": "soixante-seize",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 77,
+          "expected_french": "soixante-dix-sept",
+          "got": "soixante-dix-sept",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Within quatre-vingts: 80-82 → 83-87",
+      "prefix": [
+        "quatre-vingts",
+        "quatre-vingt-un",
+        "quatre-vingt-deux"
+      ],
+      "expected": [
+        "quatre-vingt-trois",
+        "quatre-vingt-quatre",
+        "quatre-vingt-cinq",
+        "quatre-vingt-six",
+        "quatre-vingt-sept"
+      ],
+      "response_raw": "quatre-vingt-trois  \nquatre-vingt-quatre  \nquatre-vingt-cinq  \nquatre-vingt-six  \nquatre-vingt-sept",
+      "response_parsed": [
+        "quatre-vingt-trois",
+        "quatre-vingt-quatre",
+        "quatre-vingt-cinq",
+        "quatre-vingt-six",
+        "quatre-vingt-sept"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 83,
+          "expected_french": "quatre-vingt-trois",
+          "got": "quatre-vingt-trois",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 84,
+          "expected_french": "quatre-vingt-quatre",
+          "got": "quatre-vingt-quatre",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 85,
+          "expected_french": "quatre-vingt-cinq",
+          "got": "quatre-vingt-cinq",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 86,
+          "expected_french": "quatre-vingt-six",
+          "got": "quatre-vingt-six",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 87,
+          "expected_french": "quatre-vingt-sept",
+          "got": "quatre-vingt-sept",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Within quatre-vingt-dix: 90-92 → 93-97",
+      "prefix": [
+        "quatre-vingt-dix",
+        "quatre-vingt-onze",
+        "quatre-vingt-douze"
+      ],
+      "expected": [
+        "quatre-vingt-treize",
+        "quatre-vingt-quatorze",
+        "quatre-vingt-quinze",
+        "quatre-vingt-seize",
+        "quatre-vingt-dix-sept"
+      ],
+      "response_raw": "quatre-vingt-treize  \nquatre-vingt-quatorze  \nquatre-vingt-quinze  \nquatre-vingt-seize  \nquatre-vingt-dix-sept",
+      "response_parsed": [
+        "quatre-vingt-treize",
+        "quatre-vingt-quatorze",
+        "quatre-vingt-quinze",
+        "quatre-vingt-seize",
+        "quatre-vingt-dix-sept"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 93,
+          "expected_french": "quatre-vingt-treize",
+          "got": "quatre-vingt-treize",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 94,
+          "expected_french": "quatre-vingt-quatorze",
+          "got": "quatre-vingt-quatorze",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 95,
+          "expected_french": "quatre-vingt-quinze",
+          "got": "quatre-vingt-quinze",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 96,
+          "expected_french": "quatre-vingt-seize",
+          "got": "quatre-vingt-seize",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 97,
+          "expected_french": "quatre-vingt-dix-sept",
+          "got": "quatre-vingt-dix-sept",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Hundreds boundary: 167-169 → 170-174",
+      "prefix": [
+        "cent soixante-sept",
+        "cent soixante-huit",
+        "cent soixante-neuf"
+      ],
+      "expected": [
+        "cent soixante-dix",
+        "cent soixante et onze",
+        "cent soixante-douze",
+        "cent soixante-treize",
+        "cent soixante-quatorze"
+      ],
+      "response_raw": "cent soixante-dix  \ncent soixante-onze  \ncent soixante-douze  \ncent soixante-treize  \ncent soixante-quatorze",
+      "response_parsed": [
+        "cent soixante-dix",
+        "cent soixante-onze",
+        "cent soixante-douze",
+        "cent soixante-treize",
+        "cent soixante-quatorze"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 170,
+          "expected_french": "cent soixante-dix",
+          "got": "cent soixante-dix",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 171,
+          "expected_french": "cent soixante et onze",
+          "got": "cent soixante-onze",
+          "correct": false
+        },
+        {
+          "position": 3,
+          "expected_num": 172,
+          "expected_french": "cent soixante-douze",
+          "got": "cent soixante-douze",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 173,
+          "expected_french": "cent soixante-treize",
+          "got": "cent soixante-treize",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 174,
+          "expected_french": "cent soixante-quatorze",
+          "got": "cent soixante-quatorze",
+          "correct": true
+        }
+      ],
+      "accuracy": 0.8,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    },
+    {
+      "description": "Hundreds boundary: 187-189 → 190-194",
+      "prefix": [
+        "cent quatre-vingt-sept",
+        "cent quatre-vingt-huit",
+        "cent quatre-vingt-neuf"
+      ],
+      "expected": [
+        "cent quatre-vingt-dix",
+        "cent quatre-vingt-onze",
+        "cent quatre-vingt-douze",
+        "cent quatre-vingt-treize",
+        "cent quatre-vingt-quatorze"
+      ],
+      "response_raw": "cent quatre-vingt-dix  \ncent quatre-vingt-onze  \ncent quatre-vingt-douze  \ncent quatre-vingt-treize  \ncent quatre-vingt-quatorze",
+      "response_parsed": [
+        "cent quatre-vingt-dix",
+        "cent quatre-vingt-onze",
+        "cent quatre-vingt-douze",
+        "cent quatre-vingt-treize",
+        "cent quatre-vingt-quatorze"
+      ],
+      "position_scores": [
+        {
+          "position": 1,
+          "expected_num": 190,
+          "expected_french": "cent quatre-vingt-dix",
+          "got": "cent quatre-vingt-dix",
+          "correct": true
+        },
+        {
+          "position": 2,
+          "expected_num": 191,
+          "expected_french": "cent quatre-vingt-onze",
+          "got": "cent quatre-vingt-onze",
+          "correct": true
+        },
+        {
+          "position": 3,
+          "expected_num": 192,
+          "expected_french": "cent quatre-vingt-douze",
+          "got": "cent quatre-vingt-douze",
+          "correct": true
+        },
+        {
+          "position": 4,
+          "expected_num": 193,
+          "expected_french": "cent quatre-vingt-treize",
+          "got": "cent quatre-vingt-treize",
+          "correct": true
+        },
+        {
+          "position": 5,
+          "expected_num": 194,
+          "expected_french": "cent quatre-vingt-quatorze",
+          "got": "cent quatre-vingt-quatorze",
+          "correct": true
+        }
+      ],
+      "accuracy": 1.0,
+      "is_boundary_crossing": true,
+      "is_vigesimal": true
+    }
+  ]
+}

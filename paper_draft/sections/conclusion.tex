@@ -1,0 +1,14 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We have presented a systematic investigation of how large language models handle the French vigesimal counting system. Our main findings are:
+
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item \gptfour achieves 99.7\% accuracy on French number--text conversion with zero errors in the vigesimal range, refuting prior findings of French-specific numerical deficits.
+    \item The vigesimal system's complexity persists at the representational level: 68\% higher tokenization cost, distinctive embedding clustering, and stronger magnitude encoding in French than English.
+    \item Errors, when they occur, are orthographic rather than conceptual---the model never fails to perform the implicit vigesimal arithmetic.
+\end{itemize}
+
+These results paint a nuanced picture. The French counting challenge has been behaviorally solved by frontier models, but the solution appears to involve memorization of a finite mapping rather than structural understanding of the vigesimal system. The gap between BERT-era failures~\citep{johnson2020probing} and \gptfour's near-perfect performance provides a concrete case study in how scaling resolves specific linguistic difficulties.
+
+\para{Future directions.} Three extensions would strengthen these findings. First, testing smaller models (Llama-8B, Mistral-7B) would map the capability frontier---at what scale does French counting become reliable? Second, comparing standard French with Belgian/Swiss French (\emph{septante}, \emph{nonante}) would isolate the vigesimal factor from other language-specific effects. Third, mechanistic interpretability on open-weight models could determine whether any model has learned to perform the implicit arithmetic (60+10, 4$\times$20) rather than retrieving stored mappings. Understanding this distinction would inform broader questions about how neural networks encode compositional numerical knowledge across languages.

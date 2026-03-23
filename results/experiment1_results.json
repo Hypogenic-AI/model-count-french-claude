@@ -1,0 +1,5408 @@
+{
+  "model": "gpt-4.1",
+  "test_set_size": 300,
+  "task_a_num_to_text": [
+    {
+      "number": 0,
+      "expected": "zéro",
+      "got": "zéro",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 1,
+      "expected": "un",
+      "got": "un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 2,
+      "expected": "deux",
+      "got": "deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 3,
+      "expected": "trois",
+      "got": "trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 4,
+      "expected": "quatre",
+      "got": "quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 5,
+      "expected": "cinq",
+      "got": "cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 6,
+      "expected": "six",
+      "got": "six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 7,
+      "expected": "sept",
+      "got": "sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 8,
+      "expected": "huit",
+      "got": "huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 9,
+      "expected": "neuf",
+      "got": "neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 10,
+      "expected": "dix",
+      "got": "dix",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 11,
+      "expected": "onze",
+      "got": "onze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 12,
+      "expected": "douze",
+      "got": "douze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 13,
+      "expected": "treize",
+      "got": "treize",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 14,
+      "expected": "quatorze",
+      "got": "quatorze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 15,
+      "expected": "quinze",
+      "got": "quinze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 16,
+      "expected": "seize",
+      "got": "seize",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 17,
+      "expected": "dix-sept",
+      "got": "dix-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 18,
+      "expected": "dix-huit",
+      "got": "dix-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 19,
+      "expected": "dix-neuf",
+      "got": "dix-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 20,
+      "expected": "vingt",
+      "got": "vingt",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 21,
+      "expected": "vingt et un",
+      "got": "vingt et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 22,
+      "expected": "vingt-deux",
+      "got": "vingt-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 23,
+      "expected": "vingt-trois",
+      "got": "vingt-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 24,
+      "expected": "vingt-quatre",
+      "got": "vingt-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 25,
+      "expected": "vingt-cinq",
+      "got": "vingt-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 26,
+      "expected": "vingt-six",
+      "got": "vingt-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 27,
+      "expected": "vingt-sept",
+      "got": "vingt-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 28,
+      "expected": "vingt-huit",
+      "got": "vingt-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 29,
+      "expected": "vingt-neuf",
+      "got": "vingt-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 30,
+      "expected": "trente",
+      "got": "trente",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 31,
+      "expected": "trente et un",
+      "got": "trente et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 32,
+      "expected": "trente-deux",
+      "got": "trente-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 33,
+      "expected": "trente-trois",
+      "got": "trente-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 34,
+      "expected": "trente-quatre",
+      "got": "trente-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 35,
+      "expected": "trente-cinq",
+      "got": "trente-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 36,
+      "expected": "trente-six",
+      "got": "trente-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 37,
+      "expected": "trente-sept",
+      "got": "trente-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 38,
+      "expected": "trente-huit",
+      "got": "trente-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 39,
+      "expected": "trente-neuf",
+      "got": "trente-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 40,
+      "expected": "quarante",
+      "got": "quarante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 41,
+      "expected": "quarante et un",
+      "got": "quarante et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 42,
+      "expected": "quarante-deux",
+      "got": "quarante-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 43,
+      "expected": "quarante-trois",
+      "got": "quarante-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 44,
+      "expected": "quarante-quatre",
+      "got": "quarante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 45,
+      "expected": "quarante-cinq",
+      "got": "quarante-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 46,
+      "expected": "quarante-six",
+      "got": "quarante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 47,
+      "expected": "quarante-sept",
+      "got": "quarante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 48,
+      "expected": "quarante-huit",
+      "got": "quarante-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 49,
+      "expected": "quarante-neuf",
+      "got": "quarante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 50,
+      "expected": "cinquante",
+      "got": "cinquante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 51,
+      "expected": "cinquante et un",
+      "got": "cinquante et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 52,
+      "expected": "cinquante-deux",
+      "got": "cinquante-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 53,
+      "expected": "cinquante-trois",
+      "got": "cinquante-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 54,
+      "expected": "cinquante-quatre",
+      "got": "cinquante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 55,
+      "expected": "cinquante-cinq",
+      "got": "cinquante-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 56,
+      "expected": "cinquante-six",
+      "got": "cinquante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 57,
+      "expected": "cinquante-sept",
+      "got": "cinquante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 58,
+      "expected": "cinquante-huit",
+      "got": "cinquante-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 59,
+      "expected": "cinquante-neuf",
+      "got": "cinquante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 60,
+      "expected": "soixante",
+      "got": "soixante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 61,
+      "expected": "soixante et un",
+      "got": "soixante et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 62,
+      "expected": "soixante-deux",
+      "got": "soixante-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 63,
+      "expected": "soixante-trois",
+      "got": "soixante-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 64,
+      "expected": "soixante-quatre",
+      "got": "soixante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 65,
+      "expected": "soixante-cinq",
+      "got": "soixante-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 66,
+      "expected": "soixante-six",
+      "got": "soixante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 67,
+      "expected": "soixante-sept",
+      "got": "soixante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 68,
+      "expected": "soixante-huit",
+      "got": "soixante-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 69,
+      "expected": "soixante-neuf",
+      "got": "soixante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 70,
+      "expected": "soixante-dix",
+      "got": "soixante-dix",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 71,
+      "expected": "soixante et onze",
+      "got": "soixante et onze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 72,
+      "expected": "soixante-douze",
+      "got": "soixante-douze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 73,
+      "expected": "soixante-treize",
+      "got": "soixante-treize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 74,
+      "expected": "soixante-quatorze",
+      "got": "soixante-quatorze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 75,
+      "expected": "soixante-quinze",
+      "got": "soixante-quinze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 76,
+      "expected": "soixante-seize",
+      "got": "soixante-seize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 77,
+      "expected": "soixante-dix-sept",
+      "got": "soixante-dix-sept",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 78,
+      "expected": "soixante-dix-huit",
+      "got": "soixante-dix-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 79,
+      "expected": "soixante-dix-neuf",
+      "got": "soixante-dix-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 80,
+      "expected": "quatre-vingts",
+      "got": "quatre-vingts",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 81,
+      "expected": "quatre-vingt-un",
+      "got": "quatre-vingt-un",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 82,
+      "expected": "quatre-vingt-deux",
+      "got": "quatre-vingt-deux",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 83,
+      "expected": "quatre-vingt-trois",
+      "got": "quatre-vingt-trois",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 84,
+      "expected": "quatre-vingt-quatre",
+      "got": "quatre-vingt-quatre",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 85,
+      "expected": "quatre-vingt-cinq",
+      "got": "quatre-vingt-cinq",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 86,
+      "expected": "quatre-vingt-six",
+      "got": "quatre-vingt-six",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 87,
+      "expected": "quatre-vingt-sept",
+      "got": "quatre-vingt-sept",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 88,
+      "expected": "quatre-vingt-huit",
+      "got": "quatre-vingt-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 89,
+      "expected": "quatre-vingt-neuf",
+      "got": "quatre-vingt-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 90,
+      "expected": "quatre-vingt-dix",
+      "got": "quatre-vingt-dix",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 91,
+      "expected": "quatre-vingt-onze",
+      "got": "quatre-vingt-onze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 92,
+      "expected": "quatre-vingt-douze",
+      "got": "quatre-vingt-douze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 93,
+      "expected": "quatre-vingt-treize",
+      "got": "quatre-vingt-treize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 94,
+      "expected": "quatre-vingt-quatorze",
+      "got": "quatre-vingt-quatorze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 95,
+      "expected": "quatre-vingt-quinze",
+      "got": "quatre-vingt-quinze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 96,
+      "expected": "quatre-vingt-seize",
+      "got": "quatre-vingt-seize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 97,
+      "expected": "quatre-vingt-dix-sept",
+      "got": "quatre-vingt-dix-sept",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 98,
+      "expected": "quatre-vingt-dix-huit",
+      "got": "quatre-vingt-dix-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 99,
+      "expected": "quatre-vingt-dix-neuf",
+      "got": "quatre-vingt-dix-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 100,
+      "expected": "cent",
+      "got": "cent",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 101,
+      "expected": "cent un",
+      "got": "cent un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 102,
+      "expected": "cent deux",
+      "got": "cent deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 103,
+      "expected": "cent trois",
+      "got": "cent trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 104,
+      "expected": "cent quatre",
+      "got": "cent quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 105,
+      "expected": "cent cinq",
+      "got": "cent cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 106,
+      "expected": "cent six",
+      "got": "cent six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 107,
+      "expected": "cent sept",
+      "got": "cent-sept",
+      "correct": false,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 108,
+      "expected": "cent huit",
+      "got": "cent huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 109,
+      "expected": "cent neuf",
+      "got": "cent neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 110,
+      "expected": "cent dix",
+      "got": "cent dix",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 111,
+      "expected": "cent onze",
+      "got": "cent onze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 112,
+      "expected": "cent douze",
+      "got": "cent douze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 113,
+      "expected": "cent treize",
+      "got": "cent treize",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 114,
+      "expected": "cent quatorze",
+      "got": "cent quatorze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 115,
+      "expected": "cent quinze",
+      "got": "cent quinze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 116,
+      "expected": "cent seize",
+      "got": "cent seize",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 117,
+      "expected": "cent dix-sept",
+      "got": "cent dix-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 118,
+      "expected": "cent dix-huit",
+      "got": "cent dix-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 119,
+      "expected": "cent dix-neuf",
+      "got": "cent dix-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 120,
+      "expected": "cent vingt",
+      "got": "cent vingt",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 121,
+      "expected": "cent vingt et un",
+      "got": "cent vingt et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 122,
+      "expected": "cent vingt-deux",
+      "got": "cent vingt-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 123,
+      "expected": "cent vingt-trois",
+      "got": "cent vingt-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 124,
+      "expected": "cent vingt-quatre",
+      "got": "cent vingt-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 125,
+      "expected": "cent vingt-cinq",
+      "got": "cent vingt-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 126,
+      "expected": "cent vingt-six",
+      "got": "cent vingt-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 127,
+      "expected": "cent vingt-sept",
+      "got": "cent vingt-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 128,
+      "expected": "cent vingt-huit",
+      "got": "cent vingt-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 129,
+      "expected": "cent vingt-neuf",
+      "got": "cent vingt-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 130,
+      "expected": "cent trente",
+      "got": "cent trente",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 131,
+      "expected": "cent trente et un",
+      "got": "cent trente et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 132,
+      "expected": "cent trente-deux",
+      "got": "cent trente-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 133,
+      "expected": "cent trente-trois",
+      "got": "cent trente-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 134,
+      "expected": "cent trente-quatre",
+      "got": "cent trente-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 135,
+      "expected": "cent trente-cinq",
+      "got": "cent trente-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 136,
+      "expected": "cent trente-six",
+      "got": "cent trente-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 137,
+      "expected": "cent trente-sept",
+      "got": "cent trente-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 138,
+      "expected": "cent trente-huit",
+      "got": "cent trente-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 139,
+      "expected": "cent trente-neuf",
+      "got": "cent trente-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 140,
+      "expected": "cent quarante",
+      "got": "cent quarante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 141,
+      "expected": "cent quarante et un",
+      "got": "cent quarante et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 142,
+      "expected": "cent quarante-deux",
+      "got": "cent quarante-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 143,
+      "expected": "cent quarante-trois",
+      "got": "cent quarante-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 144,
+      "expected": "cent quarante-quatre",
+      "got": "cent quarante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 145,
+      "expected": "cent quarante-cinq",
+      "got": "cent quarante-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 146,
+      "expected": "cent quarante-six",
+      "got": "cent quarante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 147,
+      "expected": "cent quarante-sept",
+      "got": "cent quarante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 148,
+      "expected": "cent quarante-huit",
+      "got": "cent quarante-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 149,
+      "expected": "cent quarante-neuf",
+      "got": "cent quarante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 150,
+      "expected": "cent cinquante",
+      "got": "cent cinquante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 151,
+      "expected": "cent cinquante et un",
+      "got": "cent cinquante et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 152,
+      "expected": "cent cinquante-deux",
+      "got": "cent cinquante-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 153,
+      "expected": "cent cinquante-trois",
+      "got": "cent cinquante-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 154,
+      "expected": "cent cinquante-quatre",
+      "got": "cent cinquante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 155,
+      "expected": "cent cinquante-cinq",
+      "got": "cent cinquante-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 156,
+      "expected": "cent cinquante-six",
+      "got": "cent cinquante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 157,
+      "expected": "cent cinquante-sept",
+      "got": "cent cinquante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 158,
+      "expected": "cent cinquante-huit",
+      "got": "cent cinquante-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 159,
+      "expected": "cent cinquante-neuf",
+      "got": "cent cinquante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 160,
+      "expected": "cent soixante",
+      "got": "cent soixante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 161,
+      "expected": "cent soixante et un",
+      "got": "cent soixante et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 162,
+      "expected": "cent soixante-deux",
+      "got": "cent soixante-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 163,
+      "expected": "cent soixante-trois",
+      "got": "cent soixante-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 164,
+      "expected": "cent soixante-quatre",
+      "got": "cent soixante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 165,
+      "expected": "cent soixante-cinq",
+      "got": "cent soixante-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 166,
+      "expected": "cent soixante-six",
+      "got": "cent soixante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 167,
+      "expected": "cent soixante-sept",
+      "got": "cent soixante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 168,
+      "expected": "cent soixante-huit",
+      "got": "cent soixante-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 169,
+      "expected": "cent soixante-neuf",
+      "got": "cent soixante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 170,
+      "expected": "cent soixante-dix",
+      "got": "cent soixante-dix",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 171,
+      "expected": "cent soixante et onze",
+      "got": "cent soixante et onze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 172,
+      "expected": "cent soixante-douze",
+      "got": "cent soixante-douze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 173,
+      "expected": "cent soixante-treize",
+      "got": "cent soixante-treize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 174,
+      "expected": "cent soixante-quatorze",
+      "got": "cent soixante-quatorze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 175,
+      "expected": "cent soixante-quinze",
+      "got": "cent soixante-quinze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 176,
+      "expected": "cent soixante-seize",
+      "got": "cent soixante-seize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 177,
+      "expected": "cent soixante-dix-sept",
+      "got": "cent soixante-dix-sept",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 178,
+      "expected": "cent soixante-dix-huit",
+      "got": "cent soixante-dix-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 179,
+      "expected": "cent soixante-dix-neuf",
+      "got": "cent soixante-dix-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 180,
+      "expected": "cent quatre-vingts",
+      "got": "cent quatre-vingts",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 181,
+      "expected": "cent quatre-vingt-un",
+      "got": "cent quatre-vingt-un",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 182,
+      "expected": "cent quatre-vingt-deux",
+      "got": "cent quatre-vingt-deux",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 183,
+      "expected": "cent quatre-vingt-trois",
+      "got": "cent quatre-vingt-trois",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 184,
+      "expected": "cent quatre-vingt-quatre",
+      "got": "cent quatre-vingt-quatre",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 185,
+      "expected": "cent quatre-vingt-cinq",
+      "got": "cent quatre-vingt-cinq",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 186,
+      "expected": "cent quatre-vingt-six",
+      "got": "cent quatre-vingt-six",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 187,
+      "expected": "cent quatre-vingt-sept",
+      "got": "cent quatre-vingt-sept",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 188,
+      "expected": "cent quatre-vingt-huit",
+      "got": "cent quatre-vingt-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 189,
+      "expected": "cent quatre-vingt-neuf",
+      "got": "cent quatre-vingt-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 190,
+      "expected": "cent quatre-vingt-dix",
+      "got": "cent quatre-vingt-dix",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 191,
+      "expected": "cent quatre-vingt-onze",
+      "got": "cent quatre-vingt-onze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 192,
+      "expected": "cent quatre-vingt-douze",
+      "got": "cent quatre-vingt-douze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 193,
+      "expected": "cent quatre-vingt-treize",
+      "got": "cent quatre-vingt-treize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 194,
+      "expected": "cent quatre-vingt-quatorze",
+      "got": "cent quatre-vingt-quatorze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 195,
+      "expected": "cent quatre-vingt-quinze",
+      "got": "cent quatre-vingt-quinze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 196,
+      "expected": "cent quatre-vingt-seize",
+      "got": "cent quatre-vingt-seize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 197,
+      "expected": "cent quatre-vingt-dix-sept",
+      "got": "cent quatre-vingt-dix-sept",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 198,
+      "expected": "cent quatre-vingt-dix-huit",
+      "got": "cent quatre-vingt-dix-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 199,
+      "expected": "cent quatre-vingt-dix-neuf",
+      "got": "cent quatre-vingt-dix-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 208,
+      "expected": "deux cent huit",
+      "got": "deux cent huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 209,
+      "expected": "deux cent neuf",
+      "got": "deux cent neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 213,
+      "expected": "deux cent treize",
+      "got": "deux cent treize",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 224,
+      "expected": "deux cent vingt-quatre",
+      "got": "deux cent vingt-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 228,
+      "expected": "deux cent vingt-huit",
+      "got": "deux cent vingt-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 236,
+      "expected": "deux cent trente-six",
+      "got": "deux cent trente-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 250,
+      "expected": "deux cent cinquante",
+      "got": "deux cent cinquante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 264,
+      "expected": "deux cent soixante-quatre",
+      "got": "deux cent soixante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 274,
+      "expected": "deux cent soixante-quatorze",
+      "got": "deux cent soixante-quatorze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 278,
+      "expected": "deux cent soixante-dix-huit",
+      "got": "deux cent soixante-dix-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 288,
+      "expected": "deux cent quatre-vingt-huit",
+      "got": "deux cent quatre-vingt-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 292,
+      "expected": "deux cent quatre-vingt-douze",
+      "got": "deux cent quatre-vingt-douze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 305,
+      "expected": "trois cent cinq",
+      "got": "trois cent cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 350,
+      "expected": "trois cent cinquante",
+      "got": "trois cent cinquante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 372,
+      "expected": "trois cent soixante-douze",
+      "got": "trois cent soixante-douze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 374,
+      "expected": "trois cent soixante-quatorze",
+      "got": "trois cent soixante-quatorze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 377,
+      "expected": "trois cent soixante-dix-sept",
+      "got": "trois cent soixante-dix-sept",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 380,
+      "expected": "trois cent quatre-vingts",
+      "got": "trois cent quatre-vingts",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 385,
+      "expected": "trois cent quatre-vingt-cinq",
+      "got": "trois cent quatre-vingt-cinq",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 391,
+      "expected": "trois cent quatre-vingt-onze",
+      "got": "trois cent quatre-vingt-onze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 400,
+      "expected": "quatre cents",
+      "got": "quatre cents",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 401,
+      "expected": "quatre cent un",
+      "got": "quatre cent un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 412,
+      "expected": "quatre cent douze",
+      "got": "quatre cent douze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 413,
+      "expected": "quatre cent treize",
+      "got": "quatre cent treize",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 421,
+      "expected": "quatre cent vingt et un",
+      "got": "quatre cent vingt et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 429,
+      "expected": "quatre cent vingt-neuf",
+      "got": "quatre cent vingt-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 431,
+      "expected": "quatre cent trente et un",
+      "got": "quatre cent trente et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 432,
+      "expected": "quatre cent trente-deux",
+      "got": "quatre cent trente-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 436,
+      "expected": "quatre cent trente-six",
+      "got": "quatre cent trente-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 439,
+      "expected": "quatre cent trente-neuf",
+      "got": "quatre cent trente-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 447,
+      "expected": "quatre cent quarante-sept",
+      "got": "quatre cent quarante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 465,
+      "expected": "quatre cent soixante-cinq",
+      "got": "quatre cent soixante-cinq",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 477,
+      "expected": "quatre cent soixante-dix-sept",
+      "got": "quatre cent soixante-dix-sept",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 480,
+      "expected": "quatre cent quatre-vingts",
+      "got": "quatre cent quatre-vingts",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 501,
+      "expected": "cinq cent un",
+      "got": "cinq cent un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 502,
+      "expected": "cinq cent deux",
+      "got": "cinq cent deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 516,
+      "expected": "cinq cent seize",
+      "got": "cinq cent seize",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 520,
+      "expected": "cinq cent vingt",
+      "got": "cinq cent vingt",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 529,
+      "expected": "cinq cent vingt-neuf",
+      "got": "cinq cent vingt-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 537,
+      "expected": "cinq cent trente-sept",
+      "got": "cinq cent trente-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 540,
+      "expected": "cinq cent quarante",
+      "got": "cinq cent quarante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 554,
+      "expected": "cinq cent cinquante-quatre",
+      "got": "cinq cent cinquante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 556,
+      "expected": "cinq cent cinquante-six",
+      "got": "cinq cent cinquante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 557,
+      "expected": "cinq cent cinquante-sept",
+      "got": "cinq cent cinquante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 558,
+      "expected": "cinq cent cinquante-huit",
+      "got": "cinq cent cinquante-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 559,
+      "expected": "cinq cent cinquante-neuf",
+      "got": "cinq cent cinquante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 574,
+      "expected": "cinq cent soixante-quatorze",
+      "got": "cinq cent soixante-quatorze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 576,
+      "expected": "cinq cent soixante-seize",
+      "got": "cinq cent soixante-seize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 578,
+      "expected": "cinq cent soixante-dix-huit",
+      "got": "cinq cent soixante-dix-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 583,
+      "expected": "cinq cent quatre-vingt-trois",
+      "got": "cinq cent quatre-vingt-trois",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 591,
+      "expected": "cinq cent quatre-vingt-onze",
+      "got": "cinq cent quatre-vingt-onze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 598,
+      "expected": "cinq cent quatre-vingt-dix-huit",
+      "got": "cinq cent quatre-vingt-dix-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 601,
+      "expected": "six cent un",
+      "got": "six cent un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 602,
+      "expected": "six cent deux",
+      "got": "six cent deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 621,
+      "expected": "six cent vingt et un",
+      "got": "six cent vingt et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 634,
+      "expected": "six cent trente-quatre",
+      "got": "six cent trente-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 644,
+      "expected": "six cent quarante-quatre",
+      "got": "six cent quarante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 650,
+      "expected": "six cent cinquante",
+      "got": "six cent cinquante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 651,
+      "expected": "six cent cinquante et un",
+      "got": "six cent cinquante et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 663,
+      "expected": "six cent soixante-trois",
+      "got": "six cent soixante-trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 689,
+      "expected": "six cent quatre-vingt-neuf",
+      "got": "six cent quatre-vingt-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 690,
+      "expected": "six cent quatre-vingt-dix",
+      "got": "six cent quatre-vingt-dix",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 695,
+      "expected": "six cent quatre-vingt-quinze",
+      "got": "six cent quatre-vingt-quinze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 699,
+      "expected": "six cent quatre-vingt-dix-neuf",
+      "got": "six cent quatre-vingt-dix-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 707,
+      "expected": "sept cent sept",
+      "got": "sept cent sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 710,
+      "expected": "sept cent dix",
+      "got": "sept cent dix",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 731,
+      "expected": "sept cent trente et un",
+      "got": "sept cent trente et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 738,
+      "expected": "sept cent trente-huit",
+      "got": "sept cent trente-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 739,
+      "expected": "sept cent trente-neuf",
+      "got": "sept cent trente-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 744,
+      "expected": "sept cent quarante-quatre",
+      "got": "sept cent quarante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 773,
+      "expected": "sept cent soixante-treize",
+      "got": "sept cent soixante-treize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 775,
+      "expected": "sept cent soixante-quinze",
+      "got": "sept cent soixante-quinze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 802,
+      "expected": "huit cent deux",
+      "got": "huit cent deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 812,
+      "expected": "huit cent douze",
+      "got": "huit cent douze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 815,
+      "expected": "huit cent quinze",
+      "got": "huit cent quinze",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 828,
+      "expected": "huit cent vingt-huit",
+      "got": "huit cent vingt-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 831,
+      "expected": "huit cent trente et un",
+      "got": "huit cent trente et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 840,
+      "expected": "huit cent quarante",
+      "got": "huit cent quarante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 844,
+      "expected": "huit cent quarante-quatre",
+      "got": "huit cent quarante-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 847,
+      "expected": "huit cent quarante-sept",
+      "got": "huit cent quarante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 849,
+      "expected": "huit cent quarante-neuf",
+      "got": "huit cent quarante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 856,
+      "expected": "huit cent cinquante-six",
+      "got": "huit cent cinquante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 866,
+      "expected": "huit cent soixante-six",
+      "got": "huit cent soixante-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 874,
+      "expected": "huit cent soixante-quatorze",
+      "got": "huit cent soixante-quatorze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 879,
+      "expected": "huit cent soixante-dix-neuf",
+      "got": "huit cent soixante-dix-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 889,
+      "expected": "huit cent quatre-vingt-neuf",
+      "got": "huit cent quatre-vingt-neuf",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 903,
+      "expected": "neuf cent trois",
+      "got": "neuf cent trois",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 930,
+      "expected": "neuf cent trente",
+      "got": "neuf cent trente",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 931,
+      "expected": "neuf cent trente et un",
+      "got": "neuf cent trente et un",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 932,
+      "expected": "neuf cent trente-deux",
+      "got": "neuf cent trente-deux",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 934,
+      "expected": "neuf cent trente-quatre",
+      "got": "neuf cent trente-quatre",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 936,
+      "expected": "neuf cent trente-six",
+      "got": "neuf cent trente-six",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 938,
+      "expected": "neuf cent trente-huit",
+      "got": "neuf cent trente-huit",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 947,
+      "expected": "neuf cent quarante-sept",
+      "got": "neuf cent quarante-sept",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 950,
+      "expected": "neuf cent cinquante",
+      "got": "neuf cent cinquante",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 969,
+      "expected": "neuf cent soixante-neuf",
+      "got": "neuf cent soixante-neuf",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 973,
+      "expected": "neuf cent soixante-treize",
+      "got": "neuf cent soixante-treize",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 982,
+      "expected": "neuf cent quatre-vingt-deux",
+      "got": "neuf cent quatre-vingt-deux",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 988,
+      "expected": "neuf cent quatre-vingt-huit",
+      "got": "neuf cent quatre-vingt-huit",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 991,
+      "expected": "neuf cent quatre-vingt-onze",
+      "got": "neuf cent quatre-vingt-onze",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    }
+  ],
+  "task_b_text_to_num": [
+    {
+      "number": 0,
+      "french_input": "zéro",
+      "expected": 0,
+      "got": 0,
+      "got_raw": "0",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 1,
+      "french_input": "un",
+      "expected": 1,
+      "got": 1,
+      "got_raw": "1",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 2,
+      "french_input": "deux",
+      "expected": 2,
+      "got": 2,
+      "got_raw": "2",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 3,
+      "french_input": "trois",
+      "expected": 3,
+      "got": 3,
+      "got_raw": "3",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 4,
+      "french_input": "quatre",
+      "expected": 4,
+      "got": 4,
+      "got_raw": "4",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 5,
+      "french_input": "cinq",
+      "expected": 5,
+      "got": 5,
+      "got_raw": "5",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 6,
+      "french_input": "six",
+      "expected": 6,
+      "got": 6,
+      "got_raw": "6",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 7,
+      "french_input": "sept",
+      "expected": 7,
+      "got": 7,
+      "got_raw": "7",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 8,
+      "french_input": "huit",
+      "expected": 8,
+      "got": 8,
+      "got_raw": "8",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 9,
+      "french_input": "neuf",
+      "expected": 9,
+      "got": 9,
+      "got_raw": "9",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 10,
+      "french_input": "dix",
+      "expected": 10,
+      "got": 10,
+      "got_raw": "10",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 11,
+      "french_input": "onze",
+      "expected": 11,
+      "got": 11,
+      "got_raw": "11",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 12,
+      "french_input": "douze",
+      "expected": 12,
+      "got": 12,
+      "got_raw": "12",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 13,
+      "french_input": "treize",
+      "expected": 13,
+      "got": 13,
+      "got_raw": "13",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 14,
+      "french_input": "quatorze",
+      "expected": 14,
+      "got": 14,
+      "got_raw": "14",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 15,
+      "french_input": "quinze",
+      "expected": 15,
+      "got": 15,
+      "got_raw": "15",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 16,
+      "french_input": "seize",
+      "expected": 16,
+      "got": 16,
+      "got_raw": "16",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 17,
+      "french_input": "dix-sept",
+      "expected": 17,
+      "got": 17,
+      "got_raw": "17",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 18,
+      "french_input": "dix-huit",
+      "expected": 18,
+      "got": 18,
+      "got_raw": "18",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 19,
+      "french_input": "dix-neuf",
+      "expected": 19,
+      "got": 19,
+      "got_raw": "19",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 20,
+      "french_input": "vingt",
+      "expected": 20,
+      "got": 20,
+      "got_raw": "20",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 21,
+      "french_input": "vingt et un",
+      "expected": 21,
+      "got": 21,
+      "got_raw": "21",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 22,
+      "french_input": "vingt-deux",
+      "expected": 22,
+      "got": 22,
+      "got_raw": "22",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 23,
+      "french_input": "vingt-trois",
+      "expected": 23,
+      "got": 23,
+      "got_raw": "23",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 24,
+      "french_input": "vingt-quatre",
+      "expected": 24,
+      "got": 24,
+      "got_raw": "24",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 25,
+      "french_input": "vingt-cinq",
+      "expected": 25,
+      "got": 25,
+      "got_raw": "25",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 26,
+      "french_input": "vingt-six",
+      "expected": 26,
+      "got": 26,
+      "got_raw": "26",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 27,
+      "french_input": "vingt-sept",
+      "expected": 27,
+      "got": 27,
+      "got_raw": "27",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 28,
+      "french_input": "vingt-huit",
+      "expected": 28,
+      "got": 28,
+      "got_raw": "28",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 29,
+      "french_input": "vingt-neuf",
+      "expected": 29,
+      "got": 29,
+      "got_raw": "29",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 30,
+      "french_input": "trente",
+      "expected": 30,
+      "got": 30,
+      "got_raw": "30",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 31,
+      "french_input": "trente et un",
+      "expected": 31,
+      "got": 31,
+      "got_raw": "31",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 32,
+      "french_input": "trente-deux",
+      "expected": 32,
+      "got": 32,
+      "got_raw": "32",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 33,
+      "french_input": "trente-trois",
+      "expected": 33,
+      "got": 33,
+      "got_raw": "33",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 34,
+      "french_input": "trente-quatre",
+      "expected": 34,
+      "got": 34,
+      "got_raw": "34",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 35,
+      "french_input": "trente-cinq",
+      "expected": 35,
+      "got": 35,
+      "got_raw": "35",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 36,
+      "french_input": "trente-six",
+      "expected": 36,
+      "got": 36,
+      "got_raw": "36",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 37,
+      "french_input": "trente-sept",
+      "expected": 37,
+      "got": 37,
+      "got_raw": "37",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 38,
+      "french_input": "trente-huit",
+      "expected": 38,
+      "got": 38,
+      "got_raw": "38",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 39,
+      "french_input": "trente-neuf",
+      "expected": 39,
+      "got": 39,
+      "got_raw": "39",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 40,
+      "french_input": "quarante",
+      "expected": 40,
+      "got": 40,
+      "got_raw": "40",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 41,
+      "french_input": "quarante et un",
+      "expected": 41,
+      "got": 41,
+      "got_raw": "41",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 42,
+      "french_input": "quarante-deux",
+      "expected": 42,
+      "got": 42,
+      "got_raw": "42",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 43,
+      "french_input": "quarante-trois",
+      "expected": 43,
+      "got": 43,
+      "got_raw": "43",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 44,
+      "french_input": "quarante-quatre",
+      "expected": 44,
+      "got": 44,
+      "got_raw": "44",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 45,
+      "french_input": "quarante-cinq",
+      "expected": 45,
+      "got": 45,
+      "got_raw": "45",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 46,
+      "french_input": "quarante-six",
+      "expected": 46,
+      "got": 46,
+      "got_raw": "46",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 47,
+      "french_input": "quarante-sept",
+      "expected": 47,
+      "got": 47,
+      "got_raw": "47",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 48,
+      "french_input": "quarante-huit",
+      "expected": 48,
+      "got": 48,
+      "got_raw": "48",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 49,
+      "french_input": "quarante-neuf",
+      "expected": 49,
+      "got": 49,
+      "got_raw": "49",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 50,
+      "french_input": "cinquante",
+      "expected": 50,
+      "got": 50,
+      "got_raw": "50",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 51,
+      "french_input": "cinquante et un",
+      "expected": 51,
+      "got": 51,
+      "got_raw": "51",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 52,
+      "french_input": "cinquante-deux",
+      "expected": 52,
+      "got": 52,
+      "got_raw": "52",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 53,
+      "french_input": "cinquante-trois",
+      "expected": 53,
+      "got": 53,
+      "got_raw": "53",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 54,
+      "french_input": "cinquante-quatre",
+      "expected": 54,
+      "got": 54,
+      "got_raw": "54",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 55,
+      "french_input": "cinquante-cinq",
+      "expected": 55,
+      "got": 55,
+      "got_raw": "55",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 56,
+      "french_input": "cinquante-six",
+      "expected": 56,
+      "got": 56,
+      "got_raw": "56",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 57,
+      "french_input": "cinquante-sept",
+      "expected": 57,
+      "got": 57,
+      "got_raw": "57",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 58,
+      "french_input": "cinquante-huit",
+      "expected": 58,
+      "got": 58,
+      "got_raw": "58",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 59,
+      "french_input": "cinquante-neuf",
+      "expected": 59,
+      "got": 59,
+      "got_raw": "59",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 60,
+      "french_input": "soixante",
+      "expected": 60,
+      "got": 60,
+      "got_raw": "60",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 61,
+      "french_input": "soixante et un",
+      "expected": 61,
+      "got": 61,
+      "got_raw": "61",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 62,
+      "french_input": "soixante-deux",
+      "expected": 62,
+      "got": 62,
+      "got_raw": "62",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 63,
+      "french_input": "soixante-trois",
+      "expected": 63,
+      "got": 63,
+      "got_raw": "63",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 64,
+      "french_input": "soixante-quatre",
+      "expected": 64,
+      "got": 64,
+      "got_raw": "64",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 65,
+      "french_input": "soixante-cinq",
+      "expected": 65,
+      "got": 65,
+      "got_raw": "65",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 66,
+      "french_input": "soixante-six",
+      "expected": 66,
+      "got": 66,
+      "got_raw": "66",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 67,
+      "french_input": "soixante-sept",
+      "expected": 67,
+      "got": 67,
+      "got_raw": "67",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 68,
+      "french_input": "soixante-huit",
+      "expected": 68,
+      "got": 68,
+      "got_raw": "68",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 69,
+      "french_input": "soixante-neuf",
+      "expected": 69,
+      "got": 69,
+      "got_raw": "69",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 70,
+      "french_input": "soixante-dix",
+      "expected": 70,
+      "got": 70,
+      "got_raw": "70",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 71,
+      "french_input": "soixante et onze",
+      "expected": 71,
+      "got": 71,
+      "got_raw": "71",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 72,
+      "french_input": "soixante-douze",
+      "expected": 72,
+      "got": 72,
+      "got_raw": "72",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 73,
+      "french_input": "soixante-treize",
+      "expected": 73,
+      "got": 73,
+      "got_raw": "73",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 74,
+      "french_input": "soixante-quatorze",
+      "expected": 74,
+      "got": 74,
+      "got_raw": "74",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 75,
+      "french_input": "soixante-quinze",
+      "expected": 75,
+      "got": 75,
+      "got_raw": "75",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 76,
+      "french_input": "soixante-seize",
+      "expected": 76,
+      "got": 76,
+      "got_raw": "76",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 77,
+      "french_input": "soixante-dix-sept",
+      "expected": 77,
+      "got": 77,
+      "got_raw": "77",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 78,
+      "french_input": "soixante-dix-huit",
+      "expected": 78,
+      "got": 78,
+      "got_raw": "78",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 79,
+      "french_input": "soixante-dix-neuf",
+      "expected": 79,
+      "got": 79,
+      "got_raw": "79",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 80,
+      "french_input": "quatre-vingts",
+      "expected": 80,
+      "got": 80,
+      "got_raw": "80",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 81,
+      "french_input": "quatre-vingt-un",
+      "expected": 81,
+      "got": 81,
+      "got_raw": "81",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 82,
+      "french_input": "quatre-vingt-deux",
+      "expected": 82,
+      "got": 82,
+      "got_raw": "82",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 83,
+      "french_input": "quatre-vingt-trois",
+      "expected": 83,
+      "got": 83,
+      "got_raw": "83",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 84,
+      "french_input": "quatre-vingt-quatre",
+      "expected": 84,
+      "got": 84,
+      "got_raw": "84",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 85,
+      "french_input": "quatre-vingt-cinq",
+      "expected": 85,
+      "got": 85,
+      "got_raw": "85",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 86,
+      "french_input": "quatre-vingt-six",
+      "expected": 86,
+      "got": 86,
+      "got_raw": "86",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 87,
+      "french_input": "quatre-vingt-sept",
+      "expected": 87,
+      "got": 87,
+      "got_raw": "87",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 88,
+      "french_input": "quatre-vingt-huit",
+      "expected": 88,
+      "got": 88,
+      "got_raw": "88",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 89,
+      "french_input": "quatre-vingt-neuf",
+      "expected": 89,
+      "got": 89,
+      "got_raw": "89",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 90,
+      "french_input": "quatre-vingt-dix",
+      "expected": 90,
+      "got": 90,
+      "got_raw": "90",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 91,
+      "french_input": "quatre-vingt-onze",
+      "expected": 91,
+      "got": 91,
+      "got_raw": "91",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 92,
+      "french_input": "quatre-vingt-douze",
+      "expected": 92,
+      "got": 92,
+      "got_raw": "92",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 93,
+      "french_input": "quatre-vingt-treize",
+      "expected": 93,
+      "got": 93,
+      "got_raw": "93",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 94,
+      "french_input": "quatre-vingt-quatorze",
+      "expected": 94,
+      "got": 94,
+      "got_raw": "94",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 95,
+      "french_input": "quatre-vingt-quinze",
+      "expected": 95,
+      "got": 95,
+      "got_raw": "95",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 96,
+      "french_input": "quatre-vingt-seize",
+      "expected": 96,
+      "got": 96,
+      "got_raw": "96",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 97,
+      "french_input": "quatre-vingt-dix-sept",
+      "expected": 97,
+      "got": 97,
+      "got_raw": "97",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 98,
+      "french_input": "quatre-vingt-dix-huit",
+      "expected": 98,
+      "got": 98,
+      "got_raw": "98",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 99,
+      "french_input": "quatre-vingt-dix-neuf",
+      "expected": 99,
+      "got": 99,
+      "got_raw": "99",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 100,
+      "french_input": "cent",
+      "expected": 100,
+      "got": 100,
+      "got_raw": "100",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 101,
+      "french_input": "cent un",
+      "expected": 101,
+      "got": 101,
+      "got_raw": "101",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 102,
+      "french_input": "cent deux",
+      "expected": 102,
+      "got": 102,
+      "got_raw": "102",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 103,
+      "french_input": "cent trois",
+      "expected": 103,
+      "got": 103,
+      "got_raw": "103",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 104,
+      "french_input": "cent quatre",
+      "expected": 104,
+      "got": 104,
+      "got_raw": "104",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 105,
+      "french_input": "cent cinq",
+      "expected": 105,
+      "got": 105,
+      "got_raw": "105",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 106,
+      "french_input": "cent six",
+      "expected": 106,
+      "got": 106,
+      "got_raw": "106",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 107,
+      "french_input": "cent sept",
+      "expected": 107,
+      "got": 107,
+      "got_raw": "107",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 108,
+      "french_input": "cent huit",
+      "expected": 108,
+      "got": 108,
+      "got_raw": "108",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 109,
+      "french_input": "cent neuf",
+      "expected": 109,
+      "got": 109,
+      "got_raw": "109",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 110,
+      "french_input": "cent dix",
+      "expected": 110,
+      "got": 110,
+      "got_raw": "110",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 111,
+      "french_input": "cent onze",
+      "expected": 111,
+      "got": 111,
+      "got_raw": "111",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 112,
+      "french_input": "cent douze",
+      "expected": 112,
+      "got": 112,
+      "got_raw": "112",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 113,
+      "french_input": "cent treize",
+      "expected": 113,
+      "got": 113,
+      "got_raw": "113",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 114,
+      "french_input": "cent quatorze",
+      "expected": 114,
+      "got": 114,
+      "got_raw": "114",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 115,
+      "french_input": "cent quinze",
+      "expected": 115,
+      "got": 115,
+      "got_raw": "115",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 116,
+      "french_input": "cent seize",
+      "expected": 116,
+      "got": 116,
+      "got_raw": "116",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 117,
+      "french_input": "cent dix-sept",
+      "expected": 117,
+      "got": 117,
+      "got_raw": "117",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 118,
+      "french_input": "cent dix-huit",
+      "expected": 118,
+      "got": 118,
+      "got_raw": "118",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 119,
+      "french_input": "cent dix-neuf",
+      "expected": 119,
+      "got": 119,
+      "got_raw": "119",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 120,
+      "french_input": "cent vingt",
+      "expected": 120,
+      "got": 120,
+      "got_raw": "120",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 121,
+      "french_input": "cent vingt et un",
+      "expected": 121,
+      "got": 121,
+      "got_raw": "121",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 122,
+      "french_input": "cent vingt-deux",
+      "expected": 122,
+      "got": 122,
+      "got_raw": "122",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 123,
+      "french_input": "cent vingt-trois",
+      "expected": 123,
+      "got": 123,
+      "got_raw": "123",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 124,
+      "french_input": "cent vingt-quatre",
+      "expected": 124,
+      "got": 124,
+      "got_raw": "124",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 125,
+      "french_input": "cent vingt-cinq",
+      "expected": 125,
+      "got": 125,
+      "got_raw": "125",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 126,
+      "french_input": "cent vingt-six",
+      "expected": 126,
+      "got": 126,
+      "got_raw": "126",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 127,
+      "french_input": "cent vingt-sept",
+      "expected": 127,
+      "got": 127,
+      "got_raw": "127",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 128,
+      "french_input": "cent vingt-huit",
+      "expected": 128,
+      "got": 128,
+      "got_raw": "128",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 129,
+      "french_input": "cent vingt-neuf",
+      "expected": 129,
+      "got": 129,
+      "got_raw": "129",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 130,
+      "french_input": "cent trente",
+      "expected": 130,
+      "got": 130,
+      "got_raw": "130",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 131,
+      "french_input": "cent trente et un",
+      "expected": 131,
+      "got": 131,
+      "got_raw": "131",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 132,
+      "french_input": "cent trente-deux",
+      "expected": 132,
+      "got": 132,
+      "got_raw": "132",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 133,
+      "french_input": "cent trente-trois",
+      "expected": 133,
+      "got": 133,
+      "got_raw": "133",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 134,
+      "french_input": "cent trente-quatre",
+      "expected": 134,
+      "got": 134,
+      "got_raw": "134",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 135,
+      "french_input": "cent trente-cinq",
+      "expected": 135,
+      "got": 135,
+      "got_raw": "135",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 136,
+      "french_input": "cent trente-six",
+      "expected": 136,
+      "got": 136,
+      "got_raw": "136",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 137,
+      "french_input": "cent trente-sept",
+      "expected": 137,
+      "got": 137,
+      "got_raw": "137",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 138,
+      "french_input": "cent trente-huit",
+      "expected": 138,
+      "got": 138,
+      "got_raw": "138",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 139,
+      "french_input": "cent trente-neuf",
+      "expected": 139,
+      "got": 139,
+      "got_raw": "139",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 140,
+      "french_input": "cent quarante",
+      "expected": 140,
+      "got": 140,
+      "got_raw": "140",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 141,
+      "french_input": "cent quarante et un",
+      "expected": 141,
+      "got": 141,
+      "got_raw": "141",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 142,
+      "french_input": "cent quarante-deux",
+      "expected": 142,
+      "got": 142,
+      "got_raw": "142",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 143,
+      "french_input": "cent quarante-trois",
+      "expected": 143,
+      "got": 143,
+      "got_raw": "143",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 144,
+      "french_input": "cent quarante-quatre",
+      "expected": 144,
+      "got": 144,
+      "got_raw": "144",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 145,
+      "french_input": "cent quarante-cinq",
+      "expected": 145,
+      "got": 145,
+      "got_raw": "145",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 146,
+      "french_input": "cent quarante-six",
+      "expected": 146,
+      "got": 146,
+      "got_raw": "146",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 147,
+      "french_input": "cent quarante-sept",
+      "expected": 147,
+      "got": 147,
+      "got_raw": "147",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 148,
+      "french_input": "cent quarante-huit",
+      "expected": 148,
+      "got": 148,
+      "got_raw": "148",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 149,
+      "french_input": "cent quarante-neuf",
+      "expected": 149,
+      "got": 149,
+      "got_raw": "149",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 150,
+      "french_input": "cent cinquante",
+      "expected": 150,
+      "got": 150,
+      "got_raw": "150",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 151,
+      "french_input": "cent cinquante et un",
+      "expected": 151,
+      "got": 151,
+      "got_raw": "151",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 152,
+      "french_input": "cent cinquante-deux",
+      "expected": 152,
+      "got": 152,
+      "got_raw": "152",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 153,
+      "french_input": "cent cinquante-trois",
+      "expected": 153,
+      "got": 153,
+      "got_raw": "153",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 154,
+      "french_input": "cent cinquante-quatre",
+      "expected": 154,
+      "got": 154,
+      "got_raw": "154",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 155,
+      "french_input": "cent cinquante-cinq",
+      "expected": 155,
+      "got": 155,
+      "got_raw": "155",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 156,
+      "french_input": "cent cinquante-six",
+      "expected": 156,
+      "got": 156,
+      "got_raw": "156",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 157,
+      "french_input": "cent cinquante-sept",
+      "expected": 157,
+      "got": 157,
+      "got_raw": "157",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 158,
+      "french_input": "cent cinquante-huit",
+      "expected": 158,
+      "got": 158,
+      "got_raw": "158",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 159,
+      "french_input": "cent cinquante-neuf",
+      "expected": 159,
+      "got": 159,
+      "got_raw": "159",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 160,
+      "french_input": "cent soixante",
+      "expected": 160,
+      "got": 160,
+      "got_raw": "160",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 161,
+      "french_input": "cent soixante et un",
+      "expected": 161,
+      "got": 161,
+      "got_raw": "161",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 162,
+      "french_input": "cent soixante-deux",
+      "expected": 162,
+      "got": 162,
+      "got_raw": "162",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 163,
+      "french_input": "cent soixante-trois",
+      "expected": 163,
+      "got": 163,
+      "got_raw": "163",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 164,
+      "french_input": "cent soixante-quatre",
+      "expected": 164,
+      "got": 164,
+      "got_raw": "164",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 165,
+      "french_input": "cent soixante-cinq",
+      "expected": 165,
+      "got": 165,
+      "got_raw": "165",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 166,
+      "french_input": "cent soixante-six",
+      "expected": 166,
+      "got": 166,
+      "got_raw": "166",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 167,
+      "french_input": "cent soixante-sept",
+      "expected": 167,
+      "got": 167,
+      "got_raw": "167",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 168,
+      "french_input": "cent soixante-huit",
+      "expected": 168,
+      "got": 168,
+      "got_raw": "168",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 169,
+      "french_input": "cent soixante-neuf",
+      "expected": 169,
+      "got": 169,
+      "got_raw": "169",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 170,
+      "french_input": "cent soixante-dix",
+      "expected": 170,
+      "got": 170,
+      "got_raw": "170",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 171,
+      "french_input": "cent soixante et onze",
+      "expected": 171,
+      "got": 171,
+      "got_raw": "171",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 172,
+      "french_input": "cent soixante-douze",
+      "expected": 172,
+      "got": 172,
+      "got_raw": "172",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 173,
+      "french_input": "cent soixante-treize",
+      "expected": 173,
+      "got": 173,
+      "got_raw": "173",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 174,
+      "french_input": "cent soixante-quatorze",
+      "expected": 174,
+      "got": 174,
+      "got_raw": "174",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 175,
+      "french_input": "cent soixante-quinze",
+      "expected": 175,
+      "got": 175,
+      "got_raw": "175",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 176,
+      "french_input": "cent soixante-seize",
+      "expected": 176,
+      "got": 176,
+      "got_raw": "176",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 177,
+      "french_input": "cent soixante-dix-sept",
+      "expected": 177,
+      "got": 177,
+      "got_raw": "177",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 178,
+      "french_input": "cent soixante-dix-huit",
+      "expected": 178,
+      "got": 178,
+      "got_raw": "178",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 179,
+      "french_input": "cent soixante-dix-neuf",
+      "expected": 179,
+      "got": 179,
+      "got_raw": "179",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 180,
+      "french_input": "cent quatre-vingts",
+      "expected": 180,
+      "got": 180,
+      "got_raw": "180",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 181,
+      "french_input": "cent quatre-vingt-un",
+      "expected": 181,
+      "got": 181,
+      "got_raw": "181",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 182,
+      "french_input": "cent quatre-vingt-deux",
+      "expected": 182,
+      "got": 182,
+      "got_raw": "182",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 183,
+      "french_input": "cent quatre-vingt-trois",
+      "expected": 183,
+      "got": 183,
+      "got_raw": "183",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 184,
+      "french_input": "cent quatre-vingt-quatre",
+      "expected": 184,
+      "got": 184,
+      "got_raw": "184",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 185,
+      "french_input": "cent quatre-vingt-cinq",
+      "expected": 185,
+      "got": 185,
+      "got_raw": "185",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 186,
+      "french_input": "cent quatre-vingt-six",
+      "expected": 186,
+      "got": 186,
+      "got_raw": "186",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 187,
+      "french_input": "cent quatre-vingt-sept",
+      "expected": 187,
+      "got": 187,
+      "got_raw": "187",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 188,
+      "french_input": "cent quatre-vingt-huit",
+      "expected": 188,
+      "got": 188,
+      "got_raw": "188",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 189,
+      "french_input": "cent quatre-vingt-neuf",
+      "expected": 189,
+      "got": 189,
+      "got_raw": "189",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 190,
+      "french_input": "cent quatre-vingt-dix",
+      "expected": 190,
+      "got": 190,
+      "got_raw": "190",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 191,
+      "french_input": "cent quatre-vingt-onze",
+      "expected": 191,
+      "got": 191,
+      "got_raw": "191",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 192,
+      "french_input": "cent quatre-vingt-douze",
+      "expected": 192,
+      "got": 192,
+      "got_raw": "192",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 193,
+      "french_input": "cent quatre-vingt-treize",
+      "expected": 193,
+      "got": 193,
+      "got_raw": "193",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 194,
+      "french_input": "cent quatre-vingt-quatorze",
+      "expected": 194,
+      "got": 194,
+      "got_raw": "194",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 195,
+      "french_input": "cent quatre-vingt-quinze",
+      "expected": 195,
+      "got": 195,
+      "got_raw": "195",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 196,
+      "french_input": "cent quatre-vingt-seize",
+      "expected": 196,
+      "got": 196,
+      "got_raw": "196",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 197,
+      "french_input": "cent quatre-vingt-dix-sept",
+      "expected": 197,
+      "got": 197,
+      "got_raw": "197",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 198,
+      "french_input": "cent quatre-vingt-dix-huit",
+      "expected": 198,
+      "got": 198,
+      "got_raw": "198",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 199,
+      "french_input": "cent quatre-vingt-dix-neuf",
+      "expected": 199,
+      "got": 199,
+      "got_raw": "199",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 208,
+      "french_input": "deux cent huit",
+      "expected": 208,
+      "got": 208,
+      "got_raw": "208",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 209,
+      "french_input": "deux cent neuf",
+      "expected": 209,
+      "got": 209,
+      "got_raw": "209",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 213,
+      "french_input": "deux cent treize",
+      "expected": 213,
+      "got": 213,
+      "got_raw": "213",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 224,
+      "french_input": "deux cent vingt-quatre",
+      "expected": 224,
+      "got": 224,
+      "got_raw": "224",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 228,
+      "french_input": "deux cent vingt-huit",
+      "expected": 228,
+      "got": 228,
+      "got_raw": "228",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 236,
+      "french_input": "deux cent trente-six",
+      "expected": 236,
+      "got": 236,
+      "got_raw": "236",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 250,
+      "french_input": "deux cent cinquante",
+      "expected": 250,
+      "got": 250,
+      "got_raw": "250",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 264,
+      "french_input": "deux cent soixante-quatre",
+      "expected": 264,
+      "got": 264,
+      "got_raw": "264",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 274,
+      "french_input": "deux cent soixante-quatorze",
+      "expected": 274,
+      "got": 274,
+      "got_raw": "274",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 278,
+      "french_input": "deux cent soixante-dix-huit",
+      "expected": 278,
+      "got": 278,
+      "got_raw": "278",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 288,
+      "french_input": "deux cent quatre-vingt-huit",
+      "expected": 288,
+      "got": 288,
+      "got_raw": "288",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 292,
+      "french_input": "deux cent quatre-vingt-douze",
+      "expected": 292,
+      "got": 292,
+      "got_raw": "292",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 305,
+      "french_input": "trois cent cinq",
+      "expected": 305,
+      "got": 305,
+      "got_raw": "305",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 350,
+      "french_input": "trois cent cinquante",
+      "expected": 350,
+      "got": 350,
+      "got_raw": "350",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 372,
+      "french_input": "trois cent soixante-douze",
+      "expected": 372,
+      "got": 372,
+      "got_raw": "372",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 374,
+      "french_input": "trois cent soixante-quatorze",
+      "expected": 374,
+      "got": 374,
+      "got_raw": "374",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 377,
+      "french_input": "trois cent soixante-dix-sept",
+      "expected": 377,
+      "got": 377,
+      "got_raw": "377",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 380,
+      "french_input": "trois cent quatre-vingts",
+      "expected": 380,
+      "got": 380,
+      "got_raw": "380",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 385,
+      "french_input": "trois cent quatre-vingt-cinq",
+      "expected": 385,
+      "got": 385,
+      "got_raw": "385",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 391,
+      "french_input": "trois cent quatre-vingt-onze",
+      "expected": 391,
+      "got": 391,
+      "got_raw": "391",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 400,
+      "french_input": "quatre cents",
+      "expected": 400,
+      "got": 400,
+      "got_raw": "400",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 401,
+      "french_input": "quatre cent un",
+      "expected": 401,
+      "got": 401,
+      "got_raw": "401",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 412,
+      "french_input": "quatre cent douze",
+      "expected": 412,
+      "got": 412,
+      "got_raw": "412",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 413,
+      "french_input": "quatre cent treize",
+      "expected": 413,
+      "got": 413,
+      "got_raw": "413",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 421,
+      "french_input": "quatre cent vingt et un",
+      "expected": 421,
+      "got": 421,
+      "got_raw": "421",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 429,
+      "french_input": "quatre cent vingt-neuf",
+      "expected": 429,
+      "got": 429,
+      "got_raw": "429",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 431,
+      "french_input": "quatre cent trente et un",
+      "expected": 431,
+      "got": 431,
+      "got_raw": "431",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 432,
+      "french_input": "quatre cent trente-deux",
+      "expected": 432,
+      "got": 432,
+      "got_raw": "432",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 436,
+      "french_input": "quatre cent trente-six",
+      "expected": 436,
+      "got": 436,
+      "got_raw": "436",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 439,
+      "french_input": "quatre cent trente-neuf",
+      "expected": 439,
+      "got": 439,
+      "got_raw": "439",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 447,
+      "french_input": "quatre cent quarante-sept",
+      "expected": 447,
+      "got": 447,
+      "got_raw": "447",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 465,
+      "french_input": "quatre cent soixante-cinq",
+      "expected": 465,
+      "got": 465,
+      "got_raw": "465",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 477,
+      "french_input": "quatre cent soixante-dix-sept",
+      "expected": 477,
+      "got": 477,
+      "got_raw": "477",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 480,
+      "french_input": "quatre cent quatre-vingts",
+      "expected": 480,
+      "got": 480,
+      "got_raw": "480",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 501,
+      "french_input": "cinq cent un",
+      "expected": 501,
+      "got": 501,
+      "got_raw": "501",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 502,
+      "french_input": "cinq cent deux",
+      "expected": 502,
+      "got": 502,
+      "got_raw": "502",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 516,
+      "french_input": "cinq cent seize",
+      "expected": 516,
+      "got": 516,
+      "got_raw": "516",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 520,
+      "french_input": "cinq cent vingt",
+      "expected": 520,
+      "got": 520,
+      "got_raw": "520",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 529,
+      "french_input": "cinq cent vingt-neuf",
+      "expected": 529,
+      "got": 529,
+      "got_raw": "529",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 537,
+      "french_input": "cinq cent trente-sept",
+      "expected": 537,
+      "got": 537,
+      "got_raw": "537",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 540,
+      "french_input": "cinq cent quarante",
+      "expected": 540,
+      "got": 540,
+      "got_raw": "540",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 554,
+      "french_input": "cinq cent cinquante-quatre",
+      "expected": 554,
+      "got": 554,
+      "got_raw": "554",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 556,
+      "french_input": "cinq cent cinquante-six",
+      "expected": 556,
+      "got": 556,
+      "got_raw": "556",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 557,
+      "french_input": "cinq cent cinquante-sept",
+      "expected": 557,
+      "got": 557,
+      "got_raw": "557",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 558,
+      "french_input": "cinq cent cinquante-huit",
+      "expected": 558,
+      "got": 558,
+      "got_raw": "558",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 559,
+      "french_input": "cinq cent cinquante-neuf",
+      "expected": 559,
+      "got": 559,
+      "got_raw": "559",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 574,
+      "french_input": "cinq cent soixante-quatorze",
+      "expected": 574,
+      "got": 574,
+      "got_raw": "574",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 576,
+      "french_input": "cinq cent soixante-seize",
+      "expected": 576,
+      "got": 576,
+      "got_raw": "576",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 578,
+      "french_input": "cinq cent soixante-dix-huit",
+      "expected": 578,
+      "got": 578,
+      "got_raw": "578",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 583,
+      "french_input": "cinq cent quatre-vingt-trois",
+      "expected": 583,
+      "got": 583,
+      "got_raw": "583",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 591,
+      "french_input": "cinq cent quatre-vingt-onze",
+      "expected": 591,
+      "got": 591,
+      "got_raw": "591",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 598,
+      "french_input": "cinq cent quatre-vingt-dix-huit",
+      "expected": 598,
+      "got": 598,
+      "got_raw": "598",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 601,
+      "french_input": "six cent un",
+      "expected": 601,
+      "got": 601,
+      "got_raw": "601",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 602,
+      "french_input": "six cent deux",
+      "expected": 602,
+      "got": 602,
+      "got_raw": "602",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 621,
+      "french_input": "six cent vingt et un",
+      "expected": 621,
+      "got": 621,
+      "got_raw": "621",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 634,
+      "french_input": "six cent trente-quatre",
+      "expected": 634,
+      "got": 634,
+      "got_raw": "634",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 644,
+      "french_input": "six cent quarante-quatre",
+      "expected": 644,
+      "got": 644,
+      "got_raw": "644",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 650,
+      "french_input": "six cent cinquante",
+      "expected": 650,
+      "got": 650,
+      "got_raw": "650",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 651,
+      "french_input": "six cent cinquante et un",
+      "expected": 651,
+      "got": 651,
+      "got_raw": "651",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 663,
+      "french_input": "six cent soixante-trois",
+      "expected": 663,
+      "got": 663,
+      "got_raw": "663",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 689,
+      "french_input": "six cent quatre-vingt-neuf",
+      "expected": 689,
+      "got": 689,
+      "got_raw": "689",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 690,
+      "french_input": "six cent quatre-vingt-dix",
+      "expected": 690,
+      "got": 690,
+      "got_raw": "690",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 695,
+      "french_input": "six cent quatre-vingt-quinze",
+      "expected": 695,
+      "got": 695,
+      "got_raw": "695",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 699,
+      "french_input": "six cent quatre-vingt-dix-neuf",
+      "expected": 699,
+      "got": 699,
+      "got_raw": "699",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    },
+    {
+      "number": 707,
+      "french_input": "sept cent sept",
+      "expected": 707,
+      "got": 707,
+      "got_raw": "707",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 710,
+      "french_input": "sept cent dix",
+      "expected": 710,
+      "got": 710,
+      "got_raw": "710",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 731,
+      "french_input": "sept cent trente et un",
+      "expected": 731,
+      "got": 731,
+      "got_raw": "731",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 738,
+      "french_input": "sept cent trente-huit",
+      "expected": 738,
+      "got": 738,
+      "got_raw": "738",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 739,
+      "french_input": "sept cent trente-neuf",
+      "expected": 739,
+      "got": 739,
+      "got_raw": "739",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 744,
+      "french_input": "sept cent quarante-quatre",
+      "expected": 744,
+      "got": 744,
+      "got_raw": "744",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 773,
+      "french_input": "sept cent soixante-treize",
+      "expected": 773,
+      "got": 773,
+      "got_raw": "773",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 775,
+      "french_input": "sept cent soixante-quinze",
+      "expected": 775,
+      "got": 775,
+      "got_raw": "775",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 802,
+      "french_input": "huit cent deux",
+      "expected": 802,
+      "got": 802,
+      "got_raw": "802",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 812,
+      "french_input": "huit cent douze",
+      "expected": 812,
+      "got": 812,
+      "got_raw": "812",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 815,
+      "french_input": "huit cent quinze",
+      "expected": 815,
+      "got": 815,
+      "got_raw": "815",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 828,
+      "french_input": "huit cent vingt-huit",
+      "expected": 828,
+      "got": 828,
+      "got_raw": "828",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 831,
+      "french_input": "huit cent trente et un",
+      "expected": 831,
+      "got": 831,
+      "got_raw": "831",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 840,
+      "french_input": "huit cent quarante",
+      "expected": 840,
+      "got": 840,
+      "got_raw": "840",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 844,
+      "french_input": "huit cent quarante-quatre",
+      "expected": 844,
+      "got": 844,
+      "got_raw": "844",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 847,
+      "french_input": "huit cent quarante-sept",
+      "expected": 847,
+      "got": 847,
+      "got_raw": "847",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 849,
+      "french_input": "huit cent quarante-neuf",
+      "expected": 849,
+      "got": 849,
+      "got_raw": "849",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 856,
+      "french_input": "huit cent cinquante-six",
+      "expected": 856,
+      "got": 856,
+      "got_raw": "856",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 866,
+      "french_input": "huit cent soixante-six",
+      "expected": 866,
+      "got": 866,
+      "got_raw": "866",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 874,
+      "french_input": "huit cent soixante-quatorze",
+      "expected": 874,
+      "got": 874,
+      "got_raw": "874",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 879,
+      "french_input": "huit cent soixante-dix-neuf",
+      "expected": 879,
+      "got": 879,
+      "got_raw": "879",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 889,
+      "french_input": "huit cent quatre-vingt-neuf",
+      "expected": 889,
+      "got": 889,
+      "got_raw": "889",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 903,
+      "french_input": "neuf cent trois",
+      "expected": 903,
+      "got": 903,
+      "got_raw": "903",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 930,
+      "french_input": "neuf cent trente",
+      "expected": 930,
+      "got": 930,
+      "got_raw": "930",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 931,
+      "french_input": "neuf cent trente et un",
+      "expected": 931,
+      "got": 931,
+      "got_raw": "931",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 932,
+      "french_input": "neuf cent trente-deux",
+      "expected": 932,
+      "got": 932,
+      "got_raw": "932",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 934,
+      "french_input": "neuf cent trente-quatre",
+      "expected": 934,
+      "got": 934,
+      "got_raw": "934",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 936,
+      "french_input": "neuf cent trente-six",
+      "expected": 936,
+      "got": 936,
+      "got_raw": "936",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 938,
+      "french_input": "neuf cent trente-huit",
+      "expected": 938,
+      "got": 938,
+      "got_raw": "938",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 947,
+      "french_input": "neuf cent quarante-sept",
+      "expected": 947,
+      "got": 947,
+      "got_raw": "947",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 950,
+      "french_input": "neuf cent cinquante",
+      "expected": 950,
+      "got": 950,
+      "got_raw": "950",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 969,
+      "french_input": "neuf cent soixante-neuf",
+      "expected": 969,
+      "got": 969,
+      "got_raw": "969",
+      "correct": true,
+      "is_vigesimal": false,
+      "vigesimal_range": null
+    },
+    {
+      "number": 973,
+      "french_input": "neuf cent soixante-treize",
+      "expected": 973,
+      "got": 973,
+      "got_raw": "973",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "soixante-dix"
+    },
+    {
+      "number": 982,
+      "french_input": "neuf cent quatre-vingt-deux",
+      "expected": 982,
+      "got": 982,
+      "got_raw": "982",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 988,
+      "french_input": "neuf cent quatre-vingt-huit",
+      "expected": 988,
+      "got": 988,
+      "got_raw": "988",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingts"
+    },
+    {
+      "number": 991,
+      "french_input": "neuf cent quatre-vingt-onze",
+      "expected": 991,
+      "got": 991,
+      "got_raw": "991",
+      "correct": true,
+      "is_vigesimal": true,
+      "vigesimal_range": "quatre-vingt-dix"
+    }
+  ]
+}

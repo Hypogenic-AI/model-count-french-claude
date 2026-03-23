@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "completion_marker": "/workspaces/model-count-french-claude/.resource_finder_complete",
+      "outputs": {
+        "literature_review": "/workspaces/model-count-french-claude/literature_review.md",
+        "resources_catalog": "/workspaces/model-count-french-claude/resources.md",
+        "papers_dir": "/workspaces/model-count-french-claude/papers",
+        "datasets_dir": "/workspaces/model-count-french-claude/datasets",
+        "code_dir": "/workspaces/model-count-french-claude/code"
+      },
+      "log_file": "/workspaces/model-count-french-claude/logs/resource_finder_claude.log",
+      "transcript_file": "/workspaces/model-count-french-claude/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 1476.9013817310333
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 923.4588282108307,
+      "log_file": "/workspaces/model-count-french-claude/logs/execution_claude.log",
+      "transcript_file": "/workspaces/model-count-french-claude/logs/execution_claude_transcript.jsonl"
+    }
+  },
+  "work_dir": "/workspaces/model-count-french-claude"
+}

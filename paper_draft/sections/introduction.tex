@@ -1,0 +1,20 @@
+\section{Introduction}
+\label{sec:intro}
+
+How does the number seventy become \emph{soixante-dix}---literally, ``sixty-ten''? In standard French, the numbers 70--99 follow a vigesimal (base-20) counting pattern inherited from Celtic and Old French, requiring speakers (and models) to perform implicit arithmetic: 70 is 60+10, 80 is 4$\times$20, and 93 is 4$\times$20+13. This system stands in stark contrast to the straightforward decimal naming of English, where ``ninety-three'' is simply 90+3. For large language models trained predominantly on English text, the French counting system poses a natural stress test: can these models learn to perform the implicit compositional arithmetic that French demands?
+
+\para{Why this matters.} Prior work has established that LLMs struggle with numerical reasoning across languages. \citet{johnson2020probing} found that French scored lowest among four languages on numerical probing tasks with BERT-era models. \citet{chen2024impact} showed that French ranks 18th out of 20 languages in arithmetic proficiency on GPT-3.5. \citet{bhattacharya2025investigating} demonstrated that implicit compositional operators---precisely the kind French counting requires---are a primary barrier to LLM numerical reasoning. Together, these findings suggest that French counting should be a persistent failure mode for language models.
+
+\para{The gap.} Despite this converging evidence, no prior study has systematically investigated how \emph{modern frontier models} handle the French vigesimal system across multiple evaluation dimensions. Existing work either uses older models~\citep{johnson2020probing, wallace2019numbers}, focuses on arithmetic rather than counting~\citep{chen2024impact}, or studies implicit operators in artificial settings rather than in a natural language~\citep{bhattacharya2025investigating}. We lack a comprehensive picture of whether the scaling and training advances of recent years have resolved the French counting challenge---and if so, whether this resolution reflects genuine structural understanding or surface-level memorization.
+
+\para{Our approach.} We conduct three complementary experiments to map LLM behavior on French counting from both output-level and representational perspectives. We evaluate \gptfour on direct number--text conversion and counting sequence completion, and we analyze the embedding geometry of French number words in \xlmr to probe internal representations. This triangulation reveals a striking dissociation: near-perfect behavioral accuracy coexists with representational signatures that reflect the vigesimal system's underlying complexity.
+
+\para{Preview of results.} \gptfour achieves 99.7\% accuracy on number-to-text conversion with zero errors in the vigesimal range (70--99), and 98.8\% on sequence completion across vigesimal boundaries---with only orthographic, not conceptual, errors. At the embedding level, however, French number words in \xlmr encode numeric magnitude far more strongly than English (Spearman $r{=}{-}0.796$ vs.\ $r{=}{-}0.380$), and vigesimal numbers require 68\% more tokens than regular numbers. The vigesimal system's difficulty has been solved behaviorally, but its computational fingerprint remains.
+
+We make the following contributions:
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item We provide the first systematic evaluation of a frontier LLM (\gptfour) on French vigesimal counting, showing near-perfect accuracy that refutes prior findings of French-specific deficits.
+    \item We demonstrate a dissociation between behavioral mastery and representational complexity: \xlmr embeddings reveal distinctive geometric signatures for vigesimal numbers despite perfect output accuracy.
+    \item We identify a 68\% tokenization overhead for vigesimal numbers, quantifying a hidden computational cost that behavioral evaluation alone cannot detect.
+    \item We release a comprehensive French counting dataset (0--999) with vigesimal annotations and compositional structure labels.
+\end{itemize}

@@ -1,0 +1,43 @@
+{
+  "experiment1": {
+    "model": "gpt-4.1",
+    "task_a_accuracy": 0.9966666666666667,
+    "task_b_accuracy": 1.0,
+    "task_a_vigesimal_accuracy": 1.0,
+    "task_a_regular_accuracy": 0.9952153110047847,
+    "errors": [
+      {
+        "number": 107,
+        "expected": "cent sept",
+        "got": "cent-sept"
+      }
+    ]
+  },
+  "experiment2": {
+    "model": "gpt-4.1",
+    "overall_accuracy": 0.9875,
+    "vigesimal_accuracy": 0.98,
+    "regular_accuracy": 1.0,
+    "errors": [
+      {
+        "description": "Hundreds boundary: 167-169 → 170-174",
+        "expected": "cent soixante et onze",
+        "got": "cent soixante-onze"
+      }
+    ]
+  },
+  "experiment3": {
+    "model": "FacebookAI/xlm-roberta-base",
+    "french_pc1_spearman": {
+      "r": -0.7956675667566755,
+      "p": 4.630247184365102e-23
+    },
+    "english_pc1_spearman": {
+      "r": -0.3795259525952595,
+      "p": 9.848464563744611e-05
+    },
+    "french_neighbor_accuracy": 0.14285714285714285,
+    "english_neighbor_accuracy": 0.09183673469387756,
+    "tokenization_vigesimal_vs_regular_mannwhitney_p": 2.7454346356239534e-12
+  }
+}

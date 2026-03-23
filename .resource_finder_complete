@@ -1,0 +1,12 @@
+Resource finding phase completed successfully.
+Timestamp: 2026-03-23T12:45:00+00:00
+Papers downloaded: 14
+Datasets downloaded: 3 (generated via num2words)
+Repositories cloned: 1
+
+Key findings:
+- French consistently ranks lowest in multilingual numeracy probing (Johnson 2020)
+- French ranks 18/20 in LLM arithmetic across languages (Chen 2024)
+- LLMs cannot infer implicit compositional structure of numeral systems (Bhattacharya 2025)
+- No existing French counting dataset found; comprehensive dataset generated (0-999, vigesimal annotations)
+- 30% of numbers 0-999 involve vigesimal forms (70-99 range in each century)

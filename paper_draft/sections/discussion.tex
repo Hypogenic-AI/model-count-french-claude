@@ -1,0 +1,35 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{The Vigesimal Challenge is Behaviorally Solved}
+
+Our most striking finding is that \gptfour shows no measurable accuracy deficit on vigesimal numbers. This directly refutes our initial hypothesis (H1) that the vigesimal range would produce 10--30\% lower accuracy, and contradicts prior findings that French numerical tasks are especially difficult for LLMs~\citep{johnson2020probing, chen2024impact}. The two errors we observe across all behavioral experiments are both orthographic---a hyphenation variant and an omitted conjunction---not failures of vigesimal arithmetic.
+
+This represents a clear capability gain relative to earlier models. \citet{johnson2020probing} found French scoring lowest among four languages on BERT-era probing, and \citet{chen2024impact} reported French ranking 18th out of 20 languages on GPT-3.5 arithmetic. \gptfour appears to have closed this gap, likely through a combination of model scale, improved training data, and architectural advances.
+
+\subsection{Representational Complexity Persists}
+
+While behavioral accuracy is near-perfect, the vigesimal system's complexity remains visible at the representational level. Three lines of evidence support this:
+
+\para{Tokenization burden.} Vigesimal numbers require 68\% more tokens than regular numbers (7.07 vs.\ 4.21). This computational overhead is invisible in accuracy metrics but implies higher latency and cost per inference. For applications processing many French numbers (\eg financial documents, census data), this tax accumulates.
+
+\para{Embedding geometry.} The unexpectedly strong magnitude encoding in French embeddings ($r = -0.796$ vs.\ $r = -0.380$ for English) suggests that the compositional transparency of French number words---which explicitly name their arithmetic components---provides richer structural cues to the model. The vigesimal system, while irregular at the surface level, is highly informative at the subword level.
+
+\para{Clustering patterns.} Vigesimal numbers cluster more tightly within decades than regular numbers, driven by shared morphological prefixes. Boundary distances at vigesimal transitions are \emph{smaller} than at regular transitions (0.57 vs.\ 0.73), the opposite of what we expected. The model appears to leverage morphological regularity within the vigesimal system rather than being confused by it.
+
+\subsection{Memorization vs.\ Understanding}
+
+The dissociation between perfect behavioral accuracy and distinctive representational signatures raises a question: has \gptfour \emph{learned} the vigesimal arithmetic (60+10=70, 4$\times$20=80) or \emph{memorized} the mapping between numbers and French words? Several considerations favor the memorization hypothesis:
+
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item The tokenization burden shows the model has not internalized a compact representation of the vigesimal system.
+    \item The orthographic errors (hyphenation, ``et'' usage) suggest retrieval from stored patterns rather than compositional generation.
+    \item French counting for 0--999 involves only ${\sim}1{,}000$ unique mappings---well within the memorization capacity of a frontier LLM.
+\end{itemize}
+
+Resolving this question would require mechanistic interpretability techniques~(\eg sparse autoencoders, attention analysis) applied to an open-weight model, which we leave for future work.
+
+\subsection{Limitations}
+\label{sec:limitations}
+
+Our study has several limitations. First, we test only one frontier model (\gptfour) for behavioral experiments; smaller or older models may still struggle with French counting. Second, we use temperature 0, which provides deterministic outputs but may mask uncertainty---higher temperatures could reveal a latent difficulty that greedy decoding conceals. Third, our number range is limited to 0--999; larger numbers (\eg \emph{neuf cent quatre-vingt-dix-neuf mille}) would test deeper compositional generalization. Fourth, the embedding analysis uses a different model (\xlmr) than the behavioral experiments (\gptfour), so we cannot directly link representational patterns to behavioral accuracy. Fifth, we do not compare against Belgian or Swiss French, which use decimal forms (\emph{septante}, \emph{nonante}) that would isolate the vigesimal factor. Finally, our string matching may miss valid orthographic variants, though the 1990 French spelling reforms provide some standardization.

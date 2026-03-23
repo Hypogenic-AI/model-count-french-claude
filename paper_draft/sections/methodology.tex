@@ -1,0 +1,52 @@
+\section{Methodology}
+\label{sec:method}
+
+We design three complementary experiments to evaluate LLM performance on French counting from behavioral and representational perspectives. All experiments focus on numbers 0--999, with particular attention to the vigesimal range (70--99 modulo 100).
+
+\subsection{Dataset}
+\label{sec:dataset}
+
+We generate a French counting dataset of 1{,}000 entries (numbers 0--999) using the \texttt{num2words} Python library with standard France French (\texttt{lang='fr'}). Each entry is annotated with: (1) the French and English number word forms; (2) a boolean \texttt{is\_vigesimal} flag for numbers in the 70--99 range (modulo 100); (3) a \texttt{vigesimal\_range} category (\emph{soixante-dix}, \emph{quatre-vingts}, or \emph{quatre-vingt-dix}); and (4) the compositional arithmetic structure (\eg ``$4 \times 20 + 13$'' for 93). Of the 1{,}000 entries, 300 fall in the vigesimal range (30\%).
+
+Our test set for behavioral experiments comprises 300 numbers: all integers 0--199 (providing two complete vigesimal cycles) plus 100 numbers randomly sampled from 200--999 (seed = 42). This design ensures exhaustive coverage of the vigesimal range while including larger numbers.
+
+\subsection{Experiment 1: Number--Text Conversion}
+\label{sec:exp1}
+
+We evaluate \gptfour on two tasks:
+
+\para{Task A: Number to text.} Given a numeric input, the model must produce the corresponding French number word. The system prompt instructs the model to return only the French word form with no additional text.
+
+\para{Task B: Text to number.} Given a French number word, the model must produce the corresponding digit. The system prompt instructs the model to return only the numeric form.
+
+We test all 300 numbers in both directions (600 API calls total). We score responses by exact string match after normalization: lowercasing, whitespace collapsing, and hyphen standardization. We compare accuracy between vigesimal (70--99) and regular ranges using Fisher's exact test.
+
+\subsection{Experiment 2: Sequence Completion}
+\label{sec:exp2}
+
+We test whether \gptfour can count through vigesimal boundaries by presenting partial counting sequences and asking the model to continue for five positions. We construct 16 test sequences across four categories:
+
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item \textbf{Boundary crossings} (6 sequences): sequences ending just before a vigesimal transition (\eg 67, 68, 69 $\rightarrow$ predict 70--74).
+    \item \textbf{Regular controls} (5 sequences): sequences crossing non-vigesimal decade boundaries (\eg 37, 38, 39 $\rightarrow$ predict 40--44).
+    \item \textbf{Within-vigesimal} (3 sequences): sequences entirely within the vigesimal range (\eg 70, 71, 72 $\rightarrow$ predict 73--77).
+    \item \textbf{Hundreds + vigesimal} (2 sequences): vigesimal transitions in the hundreds (\eg 167, 168, 169 $\rightarrow$ predict 170--174).
+\end{itemize}
+
+This yields 80 predicted positions (16 sequences $\times$ 5 positions). We score each position by exact match against the \texttt{num2words} reference.
+
+\subsection{Experiment 3: Embedding Analysis}
+\label{sec:exp3}
+
+We extract contextual embeddings from \xlmr-base~\citep{conneau2020unsupervised} for French and English number words 0--99. For each number word, we compute the mean-pooled representation across all tokens in the final hidden layer.
+
+\para{Geometric analysis.} We apply PCA to reduce embeddings to two dimensions and compute the Spearman rank correlation between the first principal component (PC1) and numeric value. This measures how well the model's embedding space preserves the number line.
+
+\para{Neighbor accuracy.} For each number $n$, we compute cosine similarity to all other number embeddings and check whether the nearest neighbor is $n \pm 1$. Higher neighbor accuracy indicates a more orderly number-line structure.
+
+\para{Tokenization analysis.} We compare the token counts required to represent vigesimal vs.\ regular French number words under the \xlmr tokenizer, testing for significant differences with a Mann-Whitney $U$ test.
+
+\subsection{Implementation Details}
+\label{sec:implementation}
+
+All \gptfour API calls use temperature 0 for deterministic outputs, with max tokens set to 100 (Experiment~1) or 200 (Experiment~2). Embedding extraction uses a single NVIDIA RTX A6000 GPU (49\,GB). Random seed is fixed at 42 for all sampling. Total API cost is approximately 616 calls across Experiments~1 and~2.

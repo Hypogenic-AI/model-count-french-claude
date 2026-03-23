@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README.md
+!**/README.md
+!**/samples/
+!generate_french_counting.py
+!french_numbers_sample.json

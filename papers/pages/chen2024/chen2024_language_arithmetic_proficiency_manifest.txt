@@ -1,0 +1,8 @@
+PDF: papers/chen2024_language_arithmetic_proficiency.pdf
+Total pages: 7
+Pages per chunk: 3
+
+Chunks:
+  chen2024_language_arithmetic_proficiency_chunk_001.pdf: pages 1-3
+  chen2024_language_arithmetic_proficiency_chunk_002.pdf: pages 4-6
+  chen2024_language_arithmetic_proficiency_chunk_003.pdf: page 7
